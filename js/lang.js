@@ -1279,4 +1279,188 @@ Quick notes for the kitchen, separated by commas|ملاحظات سريعة لل�
 Cash differences at the till|فروقات النقد في الصندوق|کیش دراز میں نقد کا فرق|गल्ले में नकद का अंतर|கல்லா ரொக்க வித்தியாசங்கள்|Diperensya ng cash sa kaha
 Till count difference|فرق عد الصندوق|کیش گنتی کا فرق|गल्ला गिनती का अंतर|கல்லா எண்ணிக்கை வித்தியாசம்|Diperensya sa bilang ng kaha
 Refund, {}|استرداد، {}|رقم واپسی، {}|रिफ़ंड, {}|திருப்பம், {}|Refund, {}
+E-invoices|الفواتير الإلكترونية|ای انوائس|ई-इनवॉइस|மின் விலைப்பட்டியல்கள்|E-invoice
+E-invoice|فاتورة إلكترونية|ای انوائس|ई-इनवॉइस|மின் விலைப்பட்டியல்|E-invoice
+E-invoice {}|فاتورة إلكترونية {}|ای انوائس {}|ई-इनवॉइस {}|மின் விலைப்பட்டியல் {}|E-invoice {}
+View e-invoice|عرض الفاتورة الإلكترونية|ای انوائس دیکھیں|ई-इनवॉइस देखें|மின் விலைப்பட்டியலைப் பார்|Tingnan ang e-invoice
+Tax invoices to companies, in the UAE electronic format|فواتير ضريبية للشركات بالصيغة الإلكترونية الإماراتية|کمپنیوں کو ٹیکس انوائس، امارات کے الیکٹرانک فارمیٹ میں|कंपनियों को टैक्स इनवॉइस, UAE के इलेक्ट्रॉनिक फ़ॉर्मेट में|நிறுவனங்களுக்கான வரி விலைப்பட்டியல், UAE மின்னணு வடிவில்|Tax invoice sa mga kumpanya, sa electronic format ng UAE
+Several bills in one|عدة فواتير في واحدة|کئی بل ایک میں|कई बिल एक में|பல பில்கள் ஒன்றில்|Pagsamahin ang mga bill
+Send all ready|إرسال كل الجاهز|تمام تیار بھیجیں|सभी तैयार भेजें|தயாரானவை அனைத்தையும் அனுப்பு|Ipadala lahat ng handa
+To companies|إلى الشركات|کمپنیوں کو|कंपनियों को|நிறுவனங்களுக்கு|Sa mga kumpanya
+Companies|الشركات|کمپنیاں|कंपनियाँ|நிறுவனங்கள்|Mga kumpanya
+From suppliers|من الموردين|سپلائرز سے|सप्लायरों से|வழங்குநர்களிடமிருந்து|Mula sa supplier
+Setup|الإعداد|سیٹ اپ|सेटअप|அமைப்பு|Setup
+Practice mode. Invoices are checked and marked, but nothing is sent. Change this in Setup when your provider is ready.|وضع التدريب. تُفحص الفواتير وتُعلَّم دون إرسال أي شيء. غيّره من الإعداد عندما يجهز مزودك.|مشق موڈ۔ انوائس جانچے اور نشان زد ہوتے ہیں، مگر کچھ بھیجا نہیں جاتا۔ فراہم کنندہ تیار ہو تو سیٹ اپ میں بدلیں۔|अभ्यास मोड। इनवॉइस जाँचे और चिह्नित होते हैं, पर कुछ भेजा नहीं जाता। प्रदाता तैयार हो तो सेटअप में बदलें।|பயிற்சி முறை. விலைப்பட்டியல்கள் சரிபார்க்கப்படும், ஆனால் எதுவும் அனுப்பப்படாது. சேவை வழங்குநர் தயாரானதும் அமைப்பில் மாற்றவும்.|Practice mode. Sinusuri ang invoice pero walang ipinapadala. Baguhin sa Setup kapag handa na ang provider.
+Company|الشركة|کمپنی|कंपनी|நிறுவனம்|Kumpanya
+Accepted|مقبولة|منظور|स्वीकृत|ஏற்கப்பட்டது|Tinanggap
+Rejected|مرفوضة|مسترد|अस्वीकृत|நிராகரிக்கப்பட்டது|Tinanggihan
+Practice|تدريب|مشق|अभ्यास|பயிற்சி|Practice
+Ready to send|جاهزة للإرسال|بھیجنے کے لیے تیار|भेजने के लिए तैयार|அனுப்பத் தயார்|Handa nang ipadala
+With the provider|لدى المزود|فراہم کنندہ کے پاس|प्रदाता के पास|வழங்குநரிடம் உள்ளது|Nasa provider
+Sent outside this system|أُرسلت خارج النظام|سسٹم سے باہر بھیجا|सिस्टम के बाहर भेजा|அமைப்புக்கு வெளியே அனுப்பப்பட்டது|Ipinadala sa labas ng system
+Answer not received|لم يصل الرد|جواب نہیں ملا|जवाब नहीं मिला|பதில் வரவில்லை|Walang natanggap na sagot
+Details missing|بيانات ناقصة|تفصیل نامکمل|विवरण अधूरा|விவரங்கள் இல்லை|Kulang ang detalye
+Fill in Setup once: your registered name, tax number, licence and address.|املأ الإعداد مرة واحدة: الاسم المسجل والرقم الضريبي والرخصة والعنوان.|سیٹ اپ ایک بار بھریں: رجسٹرڈ نام، ٹیکس نمبر، لائسنس اور پتہ۔|सेटअप एक बार भरें: पंजीकृत नाम, टैक्स नंबर, लाइसेंस और पता।|அமைப்பை ஒருமுறை நிரப்பவும்: பதிவுப் பெயர், வரி எண், உரிமம், முகவரி.|Punan ang Setup nang isang beses: rehistradong pangalan, tax number, lisensya at address.
+Open a paid bill and press E-invoice, then choose the company. At the till, the same button appears after payment.|افتح فاتورة مدفوعة واضغط فاتورة إلكترونية ثم اختر الشركة. يظهر الزر نفسه عند الصندوق بعد الدفع.|ادا شدہ بل کھولیں، ای انوائس دبائیں اور کمپنی چنیں۔ کیش دراز پر یہی بٹن ادائیگی کے بعد آتا ہے۔|चुकाया बिल खोलें, ई-इनवॉइस दबाएँ और कंपनी चुनें। गल्ले पर यही बटन भुगतान के बाद आता है।|செலுத்திய பில்லைத் திறந்து மின் விலைப்பட்டியல் அழுத்தி நிறுவனத்தைத் தேர்வு செய்யவும். கல்லாவில் பணம் பெற்ற பின் அதே பொத்தான் தோன்றும்.|Buksan ang bayad na bill, pindutin ang E-invoice at piliin ang kumpanya. Lalabas din ito sa kaha pagkatapos ng bayad.
+For a company that pays monthly, press Several bills in one.|للشركة التي تدفع شهريًا اضغط عدة فواتير في واحدة.|ماہانہ ادا کرنے والی کمپنی کے لیے کئی بل ایک میں دبائیں۔|मासिक भुगतान वाली कंपनी के लिए कई बिल एक में दबाएँ।|மாதாந்திரம் செலுத்தும் நிறுவனத்துக்கு, பல பில்கள் ஒன்றில் அழுத்தவும்.|Para sa kumpanyang buwanan ang bayad, pindutin ang Pagsamahin ang mga bill.
+Press Send. The provider checks the invoice and passes it to the company and the tax authority.|اضغط إرسال. يفحص المزود الفاتورة ويسلّمها للشركة والهيئة الضريبية.|بھیجیں دبائیں۔ فراہم کنندہ انوائس جانچ کر کمپنی اور ٹیکس اتھارٹی کو دیتا ہے۔|भेजें दबाएँ। प्रदाता इनवॉइस जाँचकर कंपनी और टैक्स प्राधिकरण को देता है।|அனுப்பு அழுத்தவும். வழங்குநர் சரிபார்த்து நிறுவனத்துக்கும் வரி ஆணையத்துக்கும் அனுப்புவார்.|Pindutin ang Ipadala. Susuriin ito ng provider at ipapasa sa kumpanya at tax authority.
+When you refund such a bill, make the credit note here.|عند استرداد فاتورة كهذه، أنشئ إشعار الدائن هنا.|ایسے بل کی رقم واپس کریں تو کریڈٹ نوٹ یہاں بنائیں۔|ऐसे बिल का रिफ़ंड करें तो क्रेडिट नोट यहाँ बनाएँ।|அத்தகைய பில்லைத் திருப்பினால், வரவுக் குறிப்பை இங்கே உருவாக்கவும்.|Kapag ni-refund ang ganitong bill, gawin dito ang credit note.
+Find a number or company|ابحث عن رقم أو شركة|نمبر یا کمپنی تلاش کریں|नंबर या कंपनी खोजें|எண் அல்லது நிறுவனத்தைத் தேடு|Hanapin ang numero o kumpanya
+No e-invoices yet. Open a bill and press E-invoice, or invoice several bills together.|لا توجد فواتير إلكترونية بعد. افتح فاتورة واضغط فاتورة إلكترونية، أو اجمع عدة فواتير.|ابھی کوئی ای انوائس نہیں۔ بل کھول کر ای انوائس دبائیں، یا کئی بل اکٹھے کریں۔|अभी कोई ई-इनवॉइस नहीं। बिल खोलकर ई-इनवॉइस दबाएँ, या कई बिल साथ करें।|இன்னும் மின் விலைப்பட்டியல் இல்லை. பில்லைத் திறந்து மின் விலைப்பட்டியல் அழுத்தவும், அல்லது பல பில்களைச் சேர்க்கவும்.|Wala pang e-invoice. Buksan ang bill at pindutin ang E-invoice, o pagsamahin ang ilang bill.
+Add the companies that ask for a tax invoice.|أضف الشركات التي تطلب فاتورة ضريبية.|وہ کمپنیاں شامل کریں جو ٹیکس انوائس مانگتی ہیں۔|वे कंपनियाँ जोड़ें जो टैक्स इनवॉइस माँगती हैं।|வரி விலைப்பட்டியல் கேட்கும் நிறுவனங்களைச் சேர்க்கவும்.|Idagdag ang mga kumpanyang humihingi ng tax invoice.
+Add company|إضافة شركة|کمپنی شامل کریں|कंपनी जोड़ें|நிறுவனம் சேர்|Magdagdag ng kumpanya
+Company saved|حُفظت الشركة|کمپنی محفوظ ہو گئی|कंपनी सहेजी गई|நிறுவனம் சேமிக்கப்பட்டது|Na-save ang kumpanya
+Tax number|الرقم الضريبي|ٹیکس نمبر|टैक्स नंबर|வரி எண்|Tax number
+Emirate|الإمارة|امارت|अमीरात|அமீரகம்|Emirate
+Invoices|الفواتير|انوائس|इनवॉइस|விலைப்பட்டியல்கள்|Mga invoice
+Dubai|دبي|دبئی|दुबई|துபாய்|Dubai
+Abu Dhabi|أبوظبي|ابوظبی|अबू धाबी|அபுதாபி|Abu Dhabi
+Sharjah|الشارقة|شارجہ|शारजाह|ஷார்ஜா|Sharjah
+Ajman|عجمان|عجمان|अजमान|அஜ்மான்|Ajman
+Umm Al Quwain|أم القيوين|ام القوین|उम्म अल क़ुवैन|உம் அல் குவைன்|Umm Al Quwain
+Ras Al Khaimah|رأس الخيمة|راس الخیمہ|रास अल ख़ैमा|ராஸ் அல் கைமா|Ras Al Khaimah
+Fujairah|الفجيرة|فجیرہ|फ़ुजैरा|புஜைரா|Fujairah
+Open a supplier e-invoice|افتح فاتورة إلكترونية من مورد|سپلائر کا ای انوائس کھولیں|सप्लायर का ई-इनवॉइस खोलें|வழங்குநரின் மின் விலைப்பட்டியலைத் திற|Buksan ang e-invoice ng supplier
+Choose the XML file from your provider. The supplier, items, VAT and total are read from it, so nobody types them again.|اختر ملف XML من مزودك. يُقرأ منه المورد والأصناف والضريبة والإجمالي دون إعادة كتابة.|فراہم کنندہ کی XML فائل چنیں۔ سپلائر، اشیا، VAT اور کل رقم اسی سے پڑھی جاتی ہے، دوبارہ لکھنا نہیں پڑتا۔|प्रदाता की XML फ़ाइल चुनें। सप्लायर, सामान, VAT और कुल उसी से पढ़े जाते हैं, दोबारा लिखना नहीं पड़ता।|வழங்குநரின் XML கோப்பைத் தேர்வு செய்யவும். வழங்குநர், பொருட்கள், VAT, மொத்தம் அதிலிருந்து படிக்கப்படும்.|Piliin ang XML file mula sa provider. Babasahin dito ang supplier, item, VAT at kabuuan kaya hindi na ita-type.
+Supplier e-invoice file|ملف فاتورة المورد|سپلائر ای انوائس فائل|सप्लायर ई-इनवॉइस फ़ाइल|வழங்குநர் மின் விலைப்பட்டியல் கோப்பு|File ng e-invoice ng supplier
+Ready for e-invoicing?|هل أنت جاهز للفوترة الإلكترونية؟|ای انوائسنگ کے لیے تیار؟|ई-इनवॉइसिंग के लिए तैयार?|மின் விலைப்பட்டியலுக்குத் தயாரா?|Handa na ba sa e-invoicing?
+E-invoices are switched on|الفواتير الإلكترونية مفعّلة|ای انوائس آن ہے|ई-इनवॉइस चालू है|மின் விலைப்பட்டியல் இயக்கத்தில் உள்ளது|Naka-on ang e-invoice
+Tax number, 15 digits|الرقم الضريبي، 15 رقمًا|ٹیکس نمبر، 15 ہندسے|टैक्स नंबर, 15 अंक|வரி எண், 15 இலக்கங்கள்|Tax number, 15 digit
+Registered name, licence and address|الاسم المسجل والرخصة والعنوان|رجسٹرڈ نام، لائسنس اور پتہ|पंजीकृत नाम, लाइसेंस और पता|பதிவுப் பெயர், உரிமம், முகவரி|Rehistradong pangalan, lisensya at address
+VAT 5% and AED|ضريبة 5% ودرهم إماراتي|VAT 5% اور AED|VAT 5% और AED|VAT 5% மற்றும் AED|VAT 5% at AED
+Companies you invoice|الشركات التي تفوترها|جن کمپنیوں کو انوائس دیتے ہیں|जिन कंपनियों को इनवॉइस देते हैं|நீங்கள் விலைப்பட்டியல் தரும் நிறுவனங்கள்|Mga kumpanyang ini-invoice
+Accredited service provider appointed|تم تعيين مزود خدمة معتمد|منظور شدہ فراہم کنندہ مقرر|मान्यता प्राप्त प्रदाता नियुक्त|அங்கீகரிக்கப்பட்ட சேவை வழங்குநர் நியமிக்கப்பட்டார்|May itinalagang accredited service provider
+Sending is connected|الإرسال متصل|بھیجنے کا رابطہ قائم|भेजना जुड़ा है|அனுப்புதல் இணைக்கப்பட்டது|Konektado ang pagpapadala
+To do|مطلوب|باقی|बाकी|செய்ய வேண்டும்|Gagawin pa
+Edit e-invoice details|تعديل بيانات الفوترة|ای انوائس کی تفصیل بدلیں|ई-इनवॉइस विवरण बदलें|மின் விலைப்பட்டியல் விவரங்களை மாற்று|Baguhin ang detalye ng e-invoice
+E-invoice details|بيانات الفوترة الإلكترونية|ای انوائس کی تفصیل|ई-इनवॉइस विवरण|மின் விலைப்பட்டியல் விவரங்கள்|Detalye ng e-invoice
+E-invoice details saved|حُفظت بيانات الفوترة|ای انوائس کی تفصیل محفوظ|ई-इनवॉइस विवरण सहेजा गया|மின் விலைப்பட்டியல் விவரங்கள் சேமிக்கப்பட்டன|Na-save ang detalye ng e-invoice
+What the rules ask|ماذا تتطلب القواعد|قواعد کیا کہتے ہیں|नियम क्या कहते हैं|விதிகள் கேட்பது|Ano ang hinihingi ng patakaran
+Invoices to companies and government need an e-invoice. Walk-in guests keep the normal bill.|فواتير الشركات والجهات الحكومية تحتاج فاتورة إلكترونية. الضيوف العاديون تبقى لهم الفاتورة المعتادة.|کمپنیوں اور حکومت کے لیے ای انوائس ضروری ہے۔ عام مہمانوں کا بل ویسا ہی رہے گا۔|कंपनियों और सरकार के लिए ई-इनवॉइस चाहिए। आम मेहमानों का बिल वैसा ही रहेगा।|நிறுவனங்களுக்கும் அரசுக்கும் மின் விலைப்பட்டியல் தேவை. சாதாரண விருந்தினருக்கு வழக்கமான பில்.|Kailangan ng e-invoice sa kumpanya at gobyerno. Karaniwang bill pa rin sa walk-in na customer.
+With revenue below AED 50 million, appoint a provider by 31 March 2027 and start by 1 July 2027.|إذا كانت الإيرادات أقل من 50 مليون درهم، فعيّن مزودًا قبل 31 مارس 2027 وابدأ في 1 يوليو 2027.|آمدنی 50 ملین درہم سے کم ہو تو 31 مارچ 2027 تک فراہم کنندہ مقرر کریں اور 1 جولائی 2027 تک شروع کریں۔|आय 5 करोड़ दिरहम से कम हो तो 31 मार्च 2027 तक प्रदाता नियुक्त करें और 1 जुलाई 2027 तक शुरू करें।|வருவாய் 50 மில்லியன் திர்ஹாமுக்குக் கீழ் என்றால், 31 மார்ச் 2027க்குள் வழங்குநரை நியமித்து 1 ஜூலை 2027க்குள் தொடங்கவும்.|Kung mas mababa sa AED 50 milyon ang kita, magtalaga ng provider hanggang Marso 31, 2027 at magsimula sa Hulyo 1, 2027.
+With revenue of AED 50 million or more, it started on 1 January 2027.|إذا بلغت الإيرادات 50 مليون درهم أو أكثر، فقد بدأ التطبيق في 1 يناير 2027.|آمدنی 50 ملین درہم یا زیادہ ہو تو یہ 1 جنوری 2027 سے لاگو ہے۔|आय 5 करोड़ दिरहम या ज़्यादा हो तो यह 1 जनवरी 2027 से लागू है।|வருவாய் 50 மில்லியன் திர்ஹாம் அல்லது அதற்கு மேல் என்றால், 1 ஜனவரி 2027 முதல் அமலில் உள்ளது.|Kung AED 50 milyon pataas ang kita, nagsimula ito noong Enero 1, 2027.
+Send each invoice within 14 days of the sale.|أرسل كل فاتورة خلال 14 يومًا من البيع.|ہر انوائس فروخت کے 14 دن کے اندر بھیجیں۔|हर इनवॉइस बिक्री के 14 दिन के भीतर भेजें।|விற்பனையின் 14 நாட்களுக்குள் ஒவ்வொரு விலைப்பட்டியலையும் அனுப்பவும்.|Ipadala ang bawat invoice sa loob ng 14 araw mula sa benta.
+A refund to a company needs a credit note.|استرداد شركة يحتاج إشعار دائن.|کمپنی کو رقم واپسی پر کریڈٹ نوٹ ضروری ہے۔|कंपनी को रिफ़ंड पर क्रेडिट नोट चाहिए।|நிறுவனத்துக்குப் பணம் திருப்பினால் வரவுக் குறிப்பு தேவை.|Kailangan ng credit note sa refund sa kumpanya.
+Keep the records for at least 5 years.|احتفظ بالسجلات 5 سنوات على الأقل.|ریکارڈ کم از کم 5 سال رکھیں۔|रिकॉर्ड कम से कम 5 साल रखें।|பதிவுகளைக் குறைந்தது 5 ஆண்டுகள் வைத்திருக்கவும்.|Itago ang record nang hindi bababa sa 5 taon.
+Summary of Ministry of Finance guidance, checked on 1 January 2027. Confirm your own dates with your tax adviser.|ملخص إرشادات وزارة المالية، روجع في 1 يناير 2027. أكّد مواعيدك مع مستشارك الضريبي.|وزارت خزانہ کی ہدایات کا خلاصہ، 1 جنوری 2027 کو دیکھا گیا۔ اپنی تاریخیں ٹیکس مشیر سے کنفرم کریں۔|वित्त मंत्रालय के मार्गदर्शन का सार, 1 जनवरी 2027 को जाँचा गया। अपनी तिथियाँ टैक्स सलाहकार से पक्की करें।|நிதி அமைச்சக வழிகாட்டுதலின் சுருக்கம், 1 ஜனவரி 2027 அன்று சரிபார்க்கப்பட்டது. உங்கள் தேதிகளை வரி ஆலோசகரிடம் உறுதிசெய்யவும்.|Buod ng gabay ng Ministry of Finance, sinuri noong Enero 1, 2027. Kumpirmahin ang petsa sa tax adviser.
+Use e-invoices|استخدام الفواتير الإلكترونية|ای انوائس استعمال کریں|ई-इनवॉइस इस्तेमाल करें|மின் விலைப்பட்டியலைப் பயன்படுத்து|Gamitin ang e-invoice
+Registered company name|الاسم المسجل للشركة|کمپنی کا رجسٹرڈ نام|कंपनी का पंजीकृत नाम|நிறுவனத்தின் பதிவுப் பெயர்|Rehistradong pangalan ng kumpanya
+Kind of licence|نوع الرخصة|لائسنس کی قسم|लाइसेंस का प्रकार|உரிம வகை|Uri ng lisensya
+Cabinet decision|قرار مجلس الوزراء|کابینہ کا فیصلہ|कैबिनेट निर्णय|அமைச்சரவை முடிவு|Cabinet decision
+Licence number|رقم الرخصة|لائسنس نمبر|लाइसेंस नंबर|உரிம எண்|Numero ng lisensya
+Licence authority|جهة إصدار الرخصة|لائسنس جاری کرنے والا ادارہ|लाइसेंस जारी करने वाली संस्था|உரிமம் வழங்கும் அமைப்பு|Nagbigay ng lisensya
+Such as Dubai Department of Economy and Tourism|مثل دائرة الاقتصاد والسياحة بدبي|جیسے Dubai Department of Economy and Tourism|जैसे Dubai Department of Economy and Tourism|உதாரணம்: Dubai Department of Economy and Tourism|Gaya ng Dubai Department of Economy and Tourism
+Street address|عنوان الشارع|گلی کا پتہ|सड़क का पता|தெரு முகவரி|Address ng kalye
+City|المدينة|شہر|शहर|நகரம்|Lungsod
+IBAN, for companies that pay by transfer|رقم الآيبان، للشركات التي تدفع بالتحويل|IBAN، ٹرانسفر سے ادا کرنے والی کمپنیوں کے لیے|IBAN, ट्रांसफ़र से भुगतान वाली कंपनियों के लिए|IBAN, பரிமாற்றம் மூலம் செலுத்தும் நிறுவனங்களுக்கு|IBAN, para sa nagbabayad sa transfer
+Yearly revenue|الإيرادات السنوية|سالانہ آمدنی|सालाना आय|ஆண்டு வருவாய்|Taunang kita
+Below AED 50 million|أقل من 50 مليون درهم|50 ملین درہم سے کم|5 करोड़ दिरहम से कम|50 மில்லியன் திர்ஹாமுக்குக் கீழ்|Mas mababa sa AED 50 milyon
+AED 50 million or more|50 مليون درهم أو أكثر|50 ملین درہم یا زیادہ|5 करोड़ दिरहम या ज़्यादा|50 மில்லியன் திர்ஹாம் அல்லது அதிகம்|AED 50 milyon pataas
+Accredited service provider|مزود الخدمة المعتمد|منظور شدہ فراہم کنندہ|मान्यता प्राप्त सेवा प्रदाता|அங்கீகரிக்கப்பட்ட சேவை வழங்குநர்|Accredited service provider
+The company you appointed in EmaraTax|الشركة التي عيّنتها في إمارات تاكس|وہ کمپنی جسے آپ نے EmaraTax میں مقرر کیا|जिस कंपनी को आपने EmaraTax में नियुक्त किया|EmaraTax இல் நீங்கள் நியமித்த நிறுவனம்|Ang kumpanyang itinalaga mo sa EmaraTax
+How invoices are sent|طريقة إرسال الفواتير|انوائس کیسے بھیجے جاتے ہیں|इनवॉइस कैसे भेजे जाते हैं|விலைப்பட்டியல் அனுப்பும் முறை|Paano ipinapadala ang invoice
+Practice, nothing is sent|تدريب، لا يُرسل شيء|مشق، کچھ نہیں بھیجا جاتا|अभ्यास, कुछ नहीं भेजा जाता|பயிற்சி, எதுவும் அனுப்பப்படாது|Practice, walang ipinapadala
+Download the file and upload it on the provider site|نزّل الملف وارفعه في موقع المزود|فائل ڈاؤن لوڈ کر کے فراہم کنندہ کی سائٹ پر اپ لوڈ کریں|फ़ाइल डाउनलोड कर प्रदाता की साइट पर अपलोड करें|கோப்பைப் பதிவிறக்கி வழங்குநர் தளத்தில் பதிவேற்றவும்|I-download ang file at i-upload sa site ng provider
+Connected to the provider|متصل بالمزود|فراہم کنندہ سے جڑا ہوا|प्रदाता से जुड़ा|வழங்குநருடன் இணைக்கப்பட்டது|Konektado sa provider
+When you leave practice, the practice invoices are cancelled|عند الخروج من التدريب تُلغى فواتير التدريب|مشق چھوڑنے پر مشق والے انوائس منسوخ ہو جاتے ہیں|अभ्यास छोड़ने पर अभ्यास इनवॉइस रद्द हो जाते हैं|பயிற்சியை விட்டதும் பயிற்சி விலைப்பட்டியல்கள் ரத்தாகும்|Makakansela ang practice invoice kapag umalis sa practice
+Bridge address, for the connected way|عنوان الجسر، للطريقة المتصلة|برج کا پتہ، براہ راست رابطے کے لیے|ब्रिज का पता, जुड़े तरीके के लिए|இணைப்பு முகவரி, நேரடி இணைப்புக்கு|Address ng bridge, para sa konektadong paraan
+The Cloudflare Worker from einvoice-bridge.js. The provider key stays there, never in this app.|خدمة Cloudflare Worker من einvoice-bridge.js. يبقى مفتاح المزود هناك وليس في هذا التطبيق.|einvoice-bridge.js والا Cloudflare Worker۔ فراہم کنندہ کی کلید وہیں رہتی ہے، اس ایپ میں نہیں۔|einvoice-bridge.js वाला Cloudflare Worker। प्रदाता की कुंजी वहीं रहती है, इस ऐप में नहीं।|einvoice-bridge.js இலிருந்து Cloudflare Worker. வழங்குநர் சாவி அங்கேயே இருக்கும், இந்த ஆப்பில் இல்லை.|Ang Cloudflare Worker mula sa einvoice-bridge.js. Doon lang ang key ng provider, hindi sa app na ito.
+The tax number has 15 digits, starts with 1 and ends with 03.|الرقم الضريبي 15 رقمًا يبدأ بـ 1 وينتهي بـ 03.|ٹیکس نمبر 15 ہندسوں کا ہوتا ہے، 1 سے شروع اور 03 پر ختم۔|टैक्स नंबर 15 अंकों का होता है, 1 से शुरू और 03 पर ख़त्म।|வரி எண் 15 இலக்கங்கள், 1 இல் தொடங்கி 03 இல் முடியும்.|15 digit ang tax number, nagsisimula sa 1 at nagtatapos sa 03.
+Enter the bridge address, or choose another way.|أدخل عنوان الجسر أو اختر طريقة أخرى.|برج کا پتہ لکھیں یا دوسرا طریقہ چنیں۔|ब्रिज का पता लिखें या दूसरा तरीका चुनें।|இணைப்பு முகவரியை உள்ளிடவும் அல்லது வேறு முறையைத் தேர்வு செய்யவும்.|Ilagay ang address ng bridge o pumili ng ibang paraan.
+15 digits. Leave empty if the company has none|15 رقمًا. اتركه فارغًا إن لم يكن للشركة رقم|15 ہندسے۔ کمپنی کا نمبر نہ ہو تو خالی چھوڑیں|15 अंक। कंपनी का नंबर न हो तो खाली छोड़ें|15 இலக்கங்கள். நிறுவனத்துக்கு இல்லையெனில் காலியாக விடவும்|15 digit. Iwanang blangko kung wala
+Connected to e-invoicing|متصلة بالفوترة الإلكترونية|ای انوائسنگ سے جڑی ہوئی|ई-इनवॉइसिंग से जुड़ी|மின் விலைப்பட்டியலுடன் இணைந்துள்ளது|Konektado sa e-invoicing
+Untick if the provider does not find this company|أزل العلامة إن لم يجد المزود هذه الشركة|فراہم کنندہ کو کمپنی نہ ملے تو نشان ہٹا دیں|प्रदाता को कंपनी न मिले तो निशान हटाएँ|வழங்குநர் இந்த நிறுவனத்தைக் கண்டறியவில்லை என்றால் நீக்கவும்|Alisin ang tsek kung hindi makita ng provider ang kumpanya
+Needed without a tax number, or when not connected|مطلوب عند عدم وجود رقم ضريبي أو عدم الاتصال|ٹیکس نمبر نہ ہو یا جڑی نہ ہو تو ضروری|टैक्स नंबर न हो या जुड़ी न हो तो ज़रूरी|வரி எண் இல்லாதபோது அல்லது இணைக்கப்படாதபோது தேவை|Kailangan kung walang tax number o hindi konektado
+Add the licence number and the licence authority.|أضف رقم الرخصة وجهة إصدارها.|لائسنس نمبر اور جاری کرنے والا ادارہ لکھیں۔|लाइसेंस नंबर और जारी करने वाली संस्था लिखें।|உரிம எண்ணையும் வழங்கிய அமைப்பையும் சேர்க்கவும்.|Ilagay ang numero ng lisensya at ang nagbigay nito.
+One invoice for several bills|فاتورة واحدة لعدة فواتير|کئی بلوں کا ایک انوائس|कई बिलों का एक इनवॉइस|பல பில்களுக்கு ஒரே விலைப்பட்டியல்|Isang invoice para sa ilang bill
+Show bills of|عرض فواتير|ان کے بل دکھائیں|इनके बिल दिखाएँ|யாருடைய பில்கள்|Ipakita ang bill ng
+All bills|كل الفواتير|تمام بل|सभी बिल|எல்லா பில்களும்|Lahat ng bill
+No finished bills without an invoice.|لا توجد فواتير منتهية بلا فاتورة إلكترونية.|انوائس کے بغیر کوئی مکمل بل نہیں۔|बिना इनवॉइस का कोई पूरा बिल नहीं।|விலைப்பட்டியல் இல்லாத முடிந்த பில் இல்லை.|Walang tapos na bill na walang invoice.
+Next|التالي|اگلا|आगे|அடுத்து|Susunod
+Choose at least one bill|اختر فاتورة واحدة على الأقل|کم از کم ایک بل چنیں|कम से कम एक बिल चुनें|குறைந்தது ஒரு பில்லைத் தேர்வு செய்யவும்|Pumili ng kahit isang bill
+Choose only paid bills, or only bills still to be paid|اختر فواتير مدفوعة فقط أو غير مدفوعة فقط|صرف ادا شدہ یا صرف باقی بل چنیں|केवल चुकाए या केवल बाकी बिल चुनें|செலுத்திய பில்கள் மட்டும், அல்லது செலுத்தாதவை மட்டும் தேர்வு செய்யவும்|Piliin lang ang bayad na, o ang hindi pa bayad
+E-invoice for a company|فاتورة إلكترونية لشركة|کمپنی کے لیے ای انوائس|कंपनी के लिए ई-इनवॉइस|நிறுவனத்துக்கான மின் விலைப்பட்டியல்|E-invoice para sa kumpanya
+Credit card|بطاقة ائتمان|کریڈٹ کارڈ|क्रेडिट कार्ड|கடன் அட்டை|Credit card
+Debit card|بطاقة خصم|ڈیبٹ کارڈ|डेबिट कार्ड|டெபிட் அட்டை|Debit card
+Cheque|شيك|چیک|चेक|காசோலை|Tseke
+Online payment|دفع إلكتروني|آن لائن ادائیگی|ऑनलाइन भुगतान|ஆன்லைன் கட்டணம்|Online na bayad
+Other or mixed|أخرى أو مختلطة|دیگر یا ملا جلا|अन्य या मिला-जुला|மற்றவை அல்லது கலப்பு|Iba o halo
+Will be paid by|سيُدفع عبر|ادائیگی کا طریقہ ہوگا|भुगतान होगा|செலுத்தப்படும் முறை|Babayaran gamit ang
+Note on the invoice, such as an order number|ملاحظة على الفاتورة، مثل رقم أمر الشراء|انوائس پر نوٹ، جیسے آرڈر نمبر|इनवॉइस पर नोट, जैसे ऑर्डर नंबर|விலைப்பட்டியலில் குறிப்பு, ஆர்டர் எண் போன்றது|Nota sa invoice, gaya ng order number
+Make the invoice|إنشاء الفاتورة|انوائس بنائیں|इनवॉइस बनाएँ|விலைப்பட்டியலை உருவாக்கு|Gawin ang invoice
+One of these bills was changed or already has an invoice.|إحدى هذه الفواتير تغيّرت أو لها فاتورة بالفعل.|ان میں سے ایک بل بدل گیا یا اس کا انوائس پہلے سے ہے۔|इनमें से एक बिल बदल गया या उसका इनवॉइस पहले से है।|இவற்றில் ஒரு பில் மாற்றப்பட்டது அல்லது ஏற்கனவே விலைப்பட்டியல் உள்ளது.|Nabago o may invoice na ang isa sa mga bill.
+Finish the e-invoice setup first|أكمل إعداد الفوترة أولًا|پہلے ای انوائس سیٹ اپ مکمل کریں|पहले ई-इनवॉइस सेटअप पूरा करें|முதலில் மின் விலைப்பட்டியல் அமைப்பை முடிக்கவும்|Tapusin muna ang setup ng e-invoice
+Finish or take payment for the order first|أنهِ الطلب أو استلم دفعه أولًا|پہلے آرڈر مکمل کریں یا ادائیگی لیں|पहले ऑर्डर पूरा करें या भुगतान लें|முதலில் ஆர்டரை முடிக்கவும் அல்லது பணம் பெறவும்|Tapusin o singilin muna ang order
+Rounding|التقريب|راؤنڈنگ|राउंडिंग|முழுமையாக்கல்|Rounding
+Cancel invoice|إلغاء الفاتورة|انوائس منسوخ کریں|इनवॉइस रद्द करें|விலைப்பட்டியலை ரத்து செய்|Kanselahin ang invoice
+Invoice cancelled|أُلغيت الفاتورة|انوائس منسوخ ہو گیا|इनवॉइस रद्द हुआ|விலைப்பட்டியல் ரத்து செய்யப்பட்டது|Nakansela ang invoice
+Download file|تنزيل الملف|فائل ڈاؤن لوڈ کریں|फ़ाइल डाउनलोड करें|கோப்பைப் பதிவிறக்கு|I-download ang file
+Update details|تحديث البيانات|تفصیل اپ ڈیٹ کریں|विवरण अपडेट करें|விவரங்களைப் புதுப்பி|I-update ang detalye
+Details updated|حُدّثت البيانات|تفصیل اپ ڈیٹ ہو گئی|विवरण अपडेट हुआ|விவரங்கள் புதுப்பிக்கப்பட்டன|Na-update ang detalye
+Send, practice only|إرسال، تدريب فقط|بھیجیں، صرف مشق|भेजें, केवल अभ्यास|அனுப்பு, பயிற்சி மட்டும்|Ipadala, practice lang
+Send to the provider|إرسال إلى المزود|فراہم کنندہ کو بھیجیں|प्रदाता को भेजें|வழங்குநருக்கு அனுப்பு|Ipadala sa provider
+Sent to the provider|أُرسلت إلى المزود|فراہم کنندہ کو بھیج دیا|प्रदाता को भेजा गया|வழங்குநருக்கு அனுப்பப்பட்டது|Naipadala sa provider
+Cancel this invoice? Its number stays used, and you can make a new one for the same bill.|إلغاء هذه الفاتورة؟ يبقى رقمها مستخدمًا ويمكنك إنشاء فاتورة جديدة لنفس الفاتورة.|یہ انوائس منسوخ کریں؟ اس کا نمبر استعمال شدہ رہے گا اور آپ اسی بل کا نیا بنا سکتے ہیں۔|यह इनवॉइस रद्द करें? इसका नंबर इस्तेमाल में रहेगा और आप उसी बिल का नया बना सकते हैं।|இந்த விலைப்பட்டியலை ரத்து செய்யவா? அதன் எண் பயன்படுத்தப்பட்டதாகவே இருக்கும்; அதே பில்லுக்குப் புதியது உருவாக்கலாம்.|Kanselahin ang invoice? Mananatiling gamit ang numero, at puwedeng gumawa ng bago para sa parehong bill.
+Provider reference|مرجع المزود|فراہم کنندہ کا حوالہ|प्रदाता संदर्भ|வழங்குநர் குறிப்பு எண்|Reference ng provider
+Practice only, nothing was sent|تدريب فقط، لم يُرسل شيء|صرف مشق، کچھ نہیں بھیجا گیا|केवल अभ्यास, कुछ नहीं भेजा गया|பயிற்சி மட்டும், எதுவும் அனுப்பப்படவில்லை|Practice lang, walang ipinadala
+Refunded, but no credit note yet:|مستردة بلا إشعار دائن بعد:|رقم واپس ہوئی، کریڈٹ نوٹ باقی:|रिफ़ंड हुआ, क्रेडिट नोट बाकी:|திருப்பப்பட்டது, வரவுக் குறிப்பு இல்லை:|Na-refund, wala pang credit note:
+{} refunded bill without a credit note|{} فاتورة مستردة بلا إشعار دائن|{} واپس شدہ بل بغیر کریڈٹ نوٹ|{} रिफ़ंड बिल बिना क्रेडिट नोट|{} திருப்பிய பில்லுக்கு வரவுக் குறிப்பு இல்லை|{} na-refund na bill na walang credit note
+{} refunded bills without a credit note|{} فواتير مستردة بلا إشعار دائن|{} واپس شدہ بل بغیر کریڈٹ نوٹ|{} रिफ़ंड बिल बिना क्रेडिट नोट|{} திருப்பிய பில்களுக்கு வரவுக் குறிப்பு இல்லை|{} na-refund na bill na walang credit note
+{} e-invoice rejected by the provider|{} فاتورة رفضها المزود|{} انوائس فراہم کنندہ نے مسترد کیا|{} इनवॉइस प्रदाता ने अस्वीकार किया|{} விலைப்பட்டியலை வழங்குநர் நிராகரித்தார்|{} e-invoice ang tinanggihan ng provider
+{} e-invoices rejected by the provider|{} فواتير رفضها المزود|{} انوائس فراہم کنندہ نے مسترد کیے|{} इनवॉइस प्रदाता ने अस्वीकार किए|{} விலைப்பட்டியல்களை வழங்குநர் நிராகரித்தார்|{} e-invoice ang tinanggihan ng provider
+{} e-invoice close to the 14-day limit|{} فاتورة تقترب من مهلة 14 يومًا|{} انوائس 14 دن کی حد کے قریب|{} इनवॉइस 14 दिन की सीमा के पास|{} விலைப்பட்டியல் 14 நாள் வரம்பை நெருங்குகிறது|{} e-invoice ang malapit na sa 14 araw
+{} e-invoices close to the 14-day limit|{} فواتير تقترب من مهلة 14 يومًا|{} انوائس 14 دن کی حد کے قریب|{} इनवॉइस 14 दिन की सीमा के पास|{} விலைப்பட்டியல்கள் 14 நாள் வரம்பை நெருங்குகின்றன|{} e-invoice ang malapit na sa 14 araw
+Credit note {}|إشعار دائن {}|کریڈٹ نوٹ {}|क्रेडिट नोट {}|வரவுக் குறிப்பு {}|Credit note {}
+Credit note for {}|إشعار دائن للفاتورة {}|{} کا کریڈٹ نوٹ|{} का क्रेडिट नोट|{} க்கான வரவுக் குறிப்பு|Credit note para sa {}
+The sale was cancelled|أُلغي البيع|فروخت منسوخ ہوئی|बिक्री रद्द हुई|விற்பனை ரத்து செய்யப்பட்டது|Nakansela ang benta
+Food was returned|أُعيد الطعام|کھانا واپس کیا گیا|खाना लौटाया गया|உணவு திருப்பி அளிக்கப்பட்டது|Ibinalik ang pagkain
+The agreed price changed|تغيّر السعر المتفق عليه|طے شدہ قیمت بدلی|तय कीमत बदली|ஒப்புக்கொண்ட விலை மாறியது|Nagbago ang napagkasunduang presyo
+Tax was charged by mistake|حُسبت الضريبة بالخطأ|ٹیکس غلطی سے لگا|टैक्स गलती से लगा|வரி தவறாக விதிக்கப்பட்டது|Nagkamali sa singil ng tax
+Make the credit note|إنشاء إشعار الدائن|کریڈٹ نوٹ بنائیں|क्रेडिट नोट बनाएँ|வரவுக் குறிப்பை உருவாக்கு|Gawin ang credit note
+Make credit note|إنشاء إشعار دائن|کریڈٹ نوٹ بنائیں|क्रेडिट नोट बनाएँ|வரவுக் குறிப்பை உருவாக்கு|Gumawa ng credit note
+For invoice {}|للفاتورة {}|انوائس {} کے لیے|इनवॉइस {} के लिए|விலைப்பட்டியல் {} க்கு|Para sa invoice {}
+Refund or void the bill first. The credit note then follows it.|استرد الفاتورة أو أبطلها أولًا ثم يتبعها إشعار الدائن.|پہلے بل کی رقم واپس کریں یا کالعدم کریں، پھر کریڈٹ نوٹ بنے گا۔|पहले बिल का रिफ़ंड या रद्द करें, फिर क्रेडिट नोट बनेगा।|முதலில் பில்லைத் திருப்பவும் அல்லது ரத்து செய்யவும்; பின் வரவுக் குறிப்பு.|I-refund o i-void muna ang bill, saka ang credit note.
+Complete these details before sending:|أكمل هذه البيانات قبل الإرسال:|بھیجنے سے پہلے یہ تفصیل مکمل کریں:|भेजने से पहले यह विवरण पूरा करें:|அனுப்பும் முன் இந்த விவரங்களை நிரப்பவும்:|Kumpletuhin ito bago ipadala:
+Your registered company name|الاسم المسجل لشركتك|آپ کی کمپنی کا رجسٹرڈ نام|आपकी कंपनी का पंजीकृत नाम|உங்கள் நிறுவனத்தின் பதிவுப் பெயர்|Rehistradong pangalan ng kumpanya mo
+Your tax number: 15 digits, starts with 1 and ends with 03|رقمك الضريبي: 15 رقمًا يبدأ بـ 1 وينتهي بـ 03|آپ کا ٹیکس نمبر: 15 ہندسے، 1 سے شروع، 03 پر ختم|आपका टैक्स नंबर: 15 अंक, 1 से शुरू, 03 पर ख़त्म|உங்கள் வரி எண்: 15 இலக்கங்கள், 1 இல் தொடங்கி 03 இல் முடியும்|Tax number mo: 15 digit, simula sa 1, dulo ay 03
+Your trade licence number|رقم رخصتك التجارية|آپ کا تجارتی لائسنس نمبر|आपका व्यापार लाइसेंस नंबर|உங்கள் வணிக உரிம எண்|Numero ng trade licence mo
+The authority that issued your licence|الجهة التي أصدرت رخصتك|آپ کا لائسنس جاری کرنے والا ادارہ|आपका लाइसेंस जारी करने वाली संस्था|உங்கள் உரிமம் வழங்கிய அமைப்பு|Ang nagbigay ng lisensya mo
+Your street address|عنوان شارعك|آپ کی گلی کا پتہ|आपकी सड़क का पता|உங்கள் தெரு முகவரி|Address ng kalye mo
+Your city|مدينتك|آپ کا شہر|आपका शहर|உங்கள் நகரம்|Lungsod mo
+Your emirate|إمارتك|آپ کی امارت|आपका अमीरात|உங்கள் அமீரகம்|Emirate mo
+The VAT rate must be 5%|يجب أن تكون نسبة الضريبة 5%|VAT کی شرح 5% ہونی چاہیے|VAT दर 5% होनी चाहिए|VAT விகிதம் 5% ஆக இருக்க வேண்டும்|Dapat 5% ang VAT
+The currency must be AED|يجب أن تكون العملة درهمًا إماراتيًا|کرنسی AED ہونی چاہیے|मुद्रा AED होनी चाहिए|நாணயம் AED ஆக இருக்க வேண்டும்|Dapat AED ang pera
+The registered name of the company|الاسم المسجل للشركة|کمپنی کا رجسٹرڈ نام|कंपनी का पंजीकृत नाम|நிறுவனத்தின் பதிவுப் பெயர்|Rehistradong pangalan ng kumpanya
+The tax number of the company: 15 digits, starts with 1 and ends with 03|الرقم الضريبي للشركة: 15 رقمًا يبدأ بـ 1 وينتهي بـ 03|کمپنی کا ٹیکس نمبر: 15 ہندسے، 1 سے شروع، 03 پر ختم|कंपनी का टैक्स नंबर: 15 अंक, 1 से शुरू, 03 पर ख़त्म|நிறுவனத்தின் வரி எண்: 15 இலக்கங்கள், 1 இல் தொடங்கி 03 இல் முடியும்|Tax number ng kumpanya: 15 digit, simula sa 1, dulo ay 03
+The company has the same tax number as you|للشركة رقمك الضريبي نفسه|کمپنی کا ٹیکس نمبر آپ جیسا ہے|कंपनी का टैक्स नंबर आपके जैसा है|நிறுவனத்தின் வரி எண் உங்களுடையதே|Pareho kayo ng tax number ng kumpanya
+The licence number and licence authority of the company|رقم رخصة الشركة وجهة إصدارها|کمپنی کا لائسنس نمبر اور ادارہ|कंपनी का लाइसेंस नंबर और संस्था|நிறுவனத்தின் உரிம எண்ணும் வழங்கிய அமைப்பும்|Lisensya ng kumpanya at ang nagbigay nito
+The street address of the company|عنوان شارع الشركة|کمپنی کی گلی کا پتہ|कंपनी की सड़क का पता|நிறுவனத்தின் தெரு முகவரி|Address ng kalye ng kumpanya
+The city of the company|مدينة الشركة|کمپنی کا شہر|कंपनी का शहर|நிறுவனத்தின் நகரம்|Lungsod ng kumpanya
+The emirate of the company|إمارة الشركة|کمپنی کی امارت|कंपनी का अमीरात|நிறுவனத்தின் அமீரகம்|Emirate ng kumpanya
+An amount above zero|مبلغ أكبر من صفر|صفر سے زیادہ رقم|शून्य से ज़्यादा रकम|பூஜ்ஜியத்துக்கு மேலான தொகை|Halagang higit sa zero
+Your IBAN, for payment by bank transfer|رقم الآيبان للدفع بالتحويل البنكي|آپ کا IBAN، بینک ٹرانسفر کے لیے|आपका IBAN, बैंक ट्रांसफ़र के लिए|உங்கள் IBAN, வங்கிப் பரிமாற்றத்துக்கு|IBAN mo, para sa bank transfer
+This number is used twice. Cancel this invoice and make it again|هذا الرقم مستخدم مرتين. ألغِ الفاتورة وأنشئها من جديد|یہ نمبر دو بار استعمال ہوا۔ انوائس منسوخ کر کے دوبارہ بنائیں|यह नंबर दो बार इस्तेमाल हुआ। इनवॉइस रद्द कर फिर बनाएँ|இந்த எண் இருமுறை பயன்படுத்தப்பட்டது. ரத்து செய்து மீண்டும் உருவாக்கவும்|Dalawang beses nagamit ang numero. Kanselahin at gawin ulit
+Not at the provider|ليست لدى المزود|فراہم کنندہ کے پاس نہیں|प्रदाता के पास नहीं|வழங்குநரிடம் இல்லை|Wala sa provider
+Ask for the result|اطلب النتيجة|نتیجہ معلوم کریں|नतीजा पूछें|முடிவைக் கேள்|Alamin ang resulta
+Ask for results|اطلب النتائج|نتائج معلوم کریں|नतीजे पूछें|முடிவுகளைக் கேள்|Alamin ang mga resulta
+Did you look on the provider site, and this invoice is not there? It can then be sent again.|هل راجعت موقع المزود ولم تجد هذه الفاتورة؟ يمكن عندها إرسالها مجددًا.|کیا آپ نے فراہم کنندہ کی سائٹ دیکھی اور یہ انوائس وہاں نہیں؟ پھر دوبارہ بھیجا جا سکتا ہے۔|क्या आपने प्रदाता की साइट देखी और यह इनवॉइस वहाँ नहीं है? तब इसे फिर भेज सकते हैं।|வழங்குநர் தளத்தில் பார்த்தீர்களா, இந்த விலைப்பட்டியல் அங்கே இல்லையா? பிறகு மீண்டும் அனுப்பலாம்.|Tiningnan mo ba sa site ng provider at wala roon ang invoice? Puwede na itong ipadala ulit.
+Yes, it is not there|نعم، ليست هناك|ہاں، وہاں نہیں ہے|हाँ, वहाँ नहीं है|ஆம், அங்கே இல்லை|Oo, wala roon
+Test the connection|اختبار الاتصال|رابطہ آزمائیں|कनेक्शन जाँचें|இணைப்பைச் சோதி|Subukan ang koneksyon
+Sending needs the real site, signed in with Microsoft.|الإرسال يحتاج الموقع الفعلي مع تسجيل دخول مايكروسوفت.|بھیجنے کے لیے اصل سائٹ اور Microsoft سائن ان ضروری ہے۔|भेजने के लिए असली साइट और Microsoft साइन-इन चाहिए।|அனுப்ப உண்மையான தளமும் Microsoft உள்நுழைவும் தேவை.|Kailangan ang totoong site at Microsoft sign-in para magpadala.
+I uploaded it|رفعتها|میں نے اپ لوڈ کر دیا|मैंने अपलोड कर दिया|பதிவேற்றிவிட்டேன்|Na-upload ko na
+Uploaded to the provider|رُفعت إلى المزود|فراہم کنندہ کو اپ لوڈ کیا|प्रदाता को अपलोड किया|வழங்குநருக்குப் பதிவேற்றப்பட்டது|Na-upload sa provider
+Reference from the provider|المرجع من المزود|فراہم کنندہ کا دیا حوالہ|प्रदाता का दिया संदर्भ|வழங்குநர் தந்த குறிப்பு எண்|Reference mula sa provider
+This is not an e-invoice file.|هذا ليس ملف فاتورة إلكترونية.|یہ ای انوائس فائل نہیں ہے۔|यह ई-इनवॉइस फ़ाइल नहीं है।|இது மின் விலைப்பட்டியல் கோப்பு அல்ல.|Hindi ito file ng e-invoice.
+Supplier invoice {}|فاتورة المورد {}|سپلائر انوائس {}|सप्लायर इनवॉइस {}|வழங்குநர் விலைப்பட்டியல் {}|Invoice ng supplier {}
+Add as expense|إضافة كمصروف|خرچ کے طور پر شامل کریں|खर्च में जोड़ें|செலவாகச் சேர்|Idagdag bilang gastos
+This invoice was already entered.|سبق إدخال هذه الفاتورة.|یہ انوائس پہلے ہی درج ہے۔|यह इनवॉइस पहले ही दर्ज है।|இந்த விலைப்பட்டியல் ஏற்கனவே உள்ளிடப்பட்டது.|Naipasok na ang invoice na ito.
+This invoice is addressed to another tax number.|هذه الفاتورة موجهة إلى رقم ضريبي آخر.|یہ انوائس کسی اور ٹیکس نمبر کے نام ہے۔|यह इनवॉइस किसी और टैक्स नंबर के नाम है।|இந்த விலைப்பட்டியல் வேறு வரி எண்ணுக்கானது.|Para sa ibang tax number ang invoice na ito.
+This is a credit note. Record it with your accountant as a manual journal.|هذا إشعار دائن. سجّله مع محاسبك كقيد يدوي.|یہ کریڈٹ نوٹ ہے۔ اکاؤنٹنٹ کے ساتھ دستی جرنل میں درج کریں۔|यह क्रेडिट नोट है। अकाउंटेंट के साथ मैनुअल जर्नल में दर्ज करें।|இது வரவுக் குறிப்பு. கணக்காளருடன் கைமுறை பதிவாகச் சேர்க்கவும்.|Credit note ito. Itala bilang manual journal kasama ang accountant.
+This invoice is not in AED.|هذه الفاتورة ليست بالدرهم.|یہ انوائس AED میں نہیں۔|यह इनवॉइस AED में नहीं है।|இந்த விலைப்பட்டியல் AED இல் இல்லை.|Hindi AED ang invoice na ito.
+This supplier is not in your list yet, or has no tax number there.|هذا المورد ليس في قائمتك أو ليس له رقم ضريبي فيها.|یہ سپلائر آپ کی فہرست میں نہیں، یا اس کا ٹیکس نمبر درج نہیں۔|यह सप्लायर आपकी सूची में नहीं है, या उसका टैक्स नंबर दर्ज नहीं।|இந்த வழங்குநர் உங்கள் பட்டியலில் இல்லை, அல்லது வரி எண் இல்லை.|Wala pa sa listahan ang supplier, o wala siyang tax number doon.
+Supplier saved. Open the file again.|حُفظ المورد. افتح الملف مرة أخرى.|سپلائر محفوظ ہو گیا۔ فائل دوبارہ کھولیں۔|सप्लायर सहेजा गया। फ़ाइल फिर खोलें।|வழங்குநர் சேமிக்கப்பட்டார். கோப்பை மீண்டும் திறக்கவும்.|Na-save ang supplier. Buksan ulit ang file.
+Check each item and unit before you save|راجع كل صنف ووحدته قبل الحفظ|محفوظ کرنے سے پہلے ہر چیز اور یونٹ دیکھیں|सहेजने से पहले हर सामान और इकाई जाँचें|சேமிக்கும் முன் ஒவ்வொரு பொருளையும் அலகையும் சரிபார்க்கவும்|Suriin ang bawat item at unit bago i-save
+This bill already has an e-invoice, so the discount cannot change.|لهذه الفاتورة فاتورة إلكترونية، فلا يمكن تغيير الخصم.|اس بل کا ای انوائس بن چکا ہے، رعایت نہیں بدل سکتی۔|इस बिल का ई-इनवॉइस बन चुका है, छूट नहीं बदल सकती।|இந்தப் பில்லுக்கு மின் விலைப்பட்டியல் உள்ளது; தள்ளுபடியை மாற்ற முடியாது.|May e-invoice na ang bill kaya hindi na mababago ang diskwento.
+{} sent, {} need details|أُرسلت {}، و{} تحتاج بيانات|{} بھیجے، {} کی تفصیل باقی|{} भेजे, {} का विवरण बाकी|{} அனுப்பப்பட்டன, {} விவரம் தேவை|{} naipadala, {} kulang ang detalye
+Before VAT|قبل الضريبة|VAT سے پہلے|VAT से पहले|VAT க்கு முன்|Bago ang VAT
 `;

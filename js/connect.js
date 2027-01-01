@@ -10,6 +10,8 @@ const Connect = (() => {
     if (mem.get('making') && Store.missing.length) await make(); return true;
   }
   const token = async () => { try { return (await app.acquireTokenSilent({ scopes, account: acct })).accessToken; } catch (e) { if (e instanceof msal.InteractionRequiredAuthError || /interaction|login|monitor_window_timeout/.test(e.errorCode || '')) { await app.acquireTokenRedirect({ scopes, account: acct }); return new Promise(() => { }); } throw e; } };
+  /* proves to the e-invoice bridge who is asking; renewed when it is about to end */
+  const idToken = async () => { let r = await app.acquireTokenSilent({ scopes, account: acct }); if (!r.idToken || !r.idTokenClaims || r.idTokenClaims.exp * 1000 < Date.now() + 12e4) r = await app.acquireTokenSilent({ scopes, account: acct, forceRefresh: true }); return r.idToken; };
   const signIn = () => app.loginRedirect({ scopes: READ, prompt: 'select_account' });
   async function make() { mem.set('making', true); scopes = MAKE; const d = openDlg('Making the SharePoint lists', '<p id="mk">Starting</p>'); try { await Store.makeLists(n => { $('#mk').textContent = 'Making ' + n; }); mem.set('making', false); closeDlg(); toast('All lists are ready'); } catch (e) { mem.set('making', false); openDlg('The lists could not be made', `<p>${esc(e.message)}</p><p>Making lists needs the owner of the SharePoint site and the permission Sites.Manage.All on the app registration.</p>`); } }
   const missing = () => `<div class="hello"><h1>Set up SharePoint</h1><p>${Store.missing.length} of ${allLists().length} lists are not on the site yet. The app can make them for you, with the right columns.</p><button class="pri big" data-a="makelists">Make the lists</button><details><summary>Missing lists</summary><p>${Store.missing.map(esc).join(', ')}</p></details></div>`;
@@ -18,5 +20,5 @@ const Connect = (() => {
       onSave: o => { if (o.siteUrl && !/^https:\/\/[\w-]+\.sharepoint\.com\/sites\/[^\s/]+\/?$/.test(o.siteUrl)) return 'The site address should look like https://yourcompany.sharepoint.com/sites/Restaurant'; mem.set('config', o); setTimeout(() => location.reload(), 300); } });
     $('#cfg').onclick = () => { const g = k => $('#f-' + k).value.trim(); copy('window.RESTAURANT = ' + JSON.stringify({ tenantId: g('tenantId'), clientId: g('clientId'), siteUrl: g('siteUrl'), gateway: g('gateway') }, null, 2) + ';\n', 'config.js copied'); };
   }
-  return { conf, start, signIn, make, missing, open, out: () => app && app.logoutRedirect({ account: acct }) };
+  return { idToken, conf, start, signIn, make, missing, open, out: () => app && app.logoutRedirect({ account: acct }) };
 })();

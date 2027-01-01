@@ -1,5 +1,5 @@
 /* Makes the app installable and quick to open. Data is never cached here. */
-const V = 'restaurant-7', F = ['./', 'index.html', 'css/app.css', 'config.js', 'js/core.js', 'js/store.js', 'js/lang.js', 'js/i18n.js', 'js/ui.js', 'js/qrcode.js', 'js/guest.js', 'js/hr.js', 'js/pos.js', 'js/staff.js', 'js/sample.js', 'js/connect.js', 'js/boot.js'];
+const V = 'restaurant-8', F = ['./', 'index.html', 'css/app.css', 'config.js', 'js/core.js', 'js/store.js', 'js/lang.js', 'js/i18n.js', 'js/ui.js', 'js/qrcode.js', 'js/guest.js', 'js/hr.js', 'js/einvoice.js', 'js/pos.js', 'js/staff.js', 'js/sample.js', 'js/connect.js', 'js/boot.js'];
 self.addEventListener('install', e => e.waitUntil(caches.open(V).then(c => c.addAll(F)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== V && x.startsWith('restaurant-')).map(x => caches.delete(x)))).then(() => clients.claim())));
 self.addEventListener('fetch', e => { const u = new URL(e.request.url); if (e.request.method !== 'GET' || u.origin !== location.origin) return; e.respondWith(fetch(e.request).then(r => { if (r.ok) { const c = r.clone(); caches.open(V).then(x => x.put(e.request, c)); } return r; }).catch(() => caches.match(e.request, { ignoreSearch: true }))); });
