@@ -725,7 +725,7 @@ Your order||آپ کا آرڈر|आपका ऑर्डर|உங்கள் �
 Your order is empty. Tap a dish to add it.||آپ کا آرڈر خالی ہے۔ شامل کرنے کے لیے پکوان دبائیں۔|आपका ऑर्डर खाली है। जोड़ने के लिए व्यंजन दबाएँ।|ஆர்டர் காலியாக உள்ளது. சேர்க்க உணவைத் தொடவும்.|Walang laman ang order mo. Pindutin ang putahe para idagdag.
 Your name (optional)||آپ کا نام (اختیاری)|आपका नाम (वैकल्पिक)|உங்கள் பெயர் (விருப்பம்)|Pangalan mo (opsyonal)
 Note for the kitchen, such as no onion||کچن کے لیے نوٹ، جیسے پیاز نہ ہو|रसोई के लिए नोट, जैसे प्याज़ नहीं|சமையலறைக்குக் குறிப்பு, எ.கா. வெங்காயம் வேண்டாம்|Paalala sa kusina, gaya ng walang sibuyas
-Prices include VAT||قیمتوں میں VAT شامل ہے|कीमतों में VAT शामिल है|விலைகளில் VAT அடங்கும்|Kasama na ang VAT sa presyo
+Prices include VAT|الأسعار تشمل الضريبة|قیمتوں میں VAT شامل ہے|कीमतों में VAT शामिल|விலையில் VAT அடங்கும்|Kasama ang VAT sa presyo
 Order something else||کچھ اور آرڈر کریں|कुछ और ऑर्डर करें|வேறு ஏதாவது ஆர்டர் செய்|Mag-order pa ng iba
 Rate this meal||اس کھانے کی رائے دیں|इस खाने की राय दें|இந்த உணவை மதிப்பிடு|I-rate ang pagkain
 My order||میرا آرڈر|मेरा ऑर्डर|என் ஆர்டர்|Order ko
@@ -742,8 +742,8 @@ This table code is not in use. Please ask our staff.||یہ میز کا کوڈ ا
 Placed {}||آرڈر کا وقت {}|ऑर्डर का समय {}|ஆர்டர் நேரம் {}|Na-order {}
 about {} minutes||تقریباً {} منٹ|लगभग {} मिनट|சுமார் {} நிமிடங்கள்|mga {} minuto
 Sending||بھیجا جا رہا ہے|भेजा जा रहा है|அனுப்பப்படுகிறது|Ipinapadala
-Remove one||ایک کم کریں|एक घटाएँ|ஒன்று குறை|Bawasan ng isa
-Add one||ایک بڑھائیں|एक बढ़ाएँ|ஒன்று சேர்|Dagdagan ng isa
+Remove one|إزالة واحد|ایک کم کریں|एक घटाएँ|ஒன்றைக் குறை|Bawasan ng isa
+Add one|إضافة واحد|ایک بڑھائیں|एक बढ़ाएँ|ஒன்றைச் சேர்|Dagdagan ng isa
 The menu is being prepared. Please ask our staff.||مینو تیار ہو رہا ہے۔ عملے سے پوچھیں۔|मेनू तैयार हो रहा है। स्टाफ़ से पूछें।|மெனு தயாராகிறது. பணியாளரிடம் கேட்கவும்.|Inihahanda pa ang menu. Magtanong sa staff.
 Order online||آن لائن آرڈر|ऑनलाइन ऑर्डर|ஆன்லைன் ஆர்டர்|Mag-order online
 Your area||آپ کا علاقہ|आपका क्षेत्र|உங்கள் பகுதி|Lugar mo
@@ -1124,4 +1124,159 @@ Last working day|آخر يوم عمل|کام کا آخری دن|काम का
 The salary of the last month is paid through payroll as usual. Check the result with your HR adviser before you pay.|راتب الشهر الأخير يُدفع عبر الرواتب كالمعتاد. راجع النتيجة مع مستشارك قبل الدفع.|آخری مہینے کی تنخواہ معمول کے مطابق ادا ہو گی۔ ادائیگی سے پہلے HR مشیر سے چیک کرائیں۔|आखिरी महीने का वेतन सामान्य रूप से दिया जाएगा। भुगतान से पहले HR सलाहकार से जाँचें।|கடைசி மாதச் சம்பளம் வழக்கம்போல் ஊதியத்தில் வழங்கப்படும். செலுத்தும் முன் HR ஆலோசகரிடம் சரிபார்க்கவும்.|Sa payroll babayaran ang sahod ng huling buwan. Ipasuri sa HR adviser bago magbayad.
 End of service gratuity|مكافأة نهاية الخدمة|گریجویٹی|सेवा समाप्ति ग्रेच्युटी|பணிக்கொடை|End of service gratuity
 Unused annual leave|إجازة سنوية غير مستخدمة|غیر استعمال شدہ سالانہ چھٹی|अप्रयुक्त वार्षिक छुट्टी|பயன்படுத்தாத ஆண்டு விடுப்பு|Hindi nagamit na annual leave
+Point of sale|نقطة البيع|پوائنٹ آف سیل|पॉइंट ऑफ सेल|விற்பனை மையம்|Point of sale
+Sell|بيع|فروخت|बिक्री|விற்பனை|Benta
+Waiter|نادل|ویٹر|वेटर|பணியாளர்|Waiter
+Sell in the hall, for takeaway and for delivery|البيع في الصالة والسفري والتوصيل|ہال، ٹیک اوے اور ڈیلیوری کے لیے فروخت|हॉल, टेकअवे और डिलीवरी की बिक्री|அரங்கு, பார்சல், டெலிவரி விற்பனை|Benta sa dining, takeaway at delivery
+Hall|الصالة|ہال|हॉल|அரங்கு|Dining
+Open orders|الطلبات المفتوحة|کھلے آرڈر|खुले ऑर्डर|திறந்த ஆர்டர்கள்|Bukas na order
+Open the till|افتح الصندوق|کیش دراز کھولیں|गल्ला खोलें|கல்லாவைத் திற|Buksan ang kaha
+Order type|نوع الطلب|آرڈر کی قسم|ऑर्डर का प्रकार|ஆர்டர் வகை|Uri ng order
+{} of {} tables free|{} من {} طاولات فارغة|{2} میں سے {1} میزیں خالی|{2} में से {1} टेबल खाली|{2} மேசைகளில் {1} காலி|{} sa {} mesa ang bakante
+Free|فارغة|خالی|खाली|காலி|Bakante
+To pay|المطلوب دفعه|ادا کرنا ہے|भुगतान बाकी|செலுத்த வேண்டியது|Babayaran
+Not sent yet|لم يُرسل بعد|ابھی نہیں بھیجا|अभी नहीं भेजा|இன்னும் அனுப்பவில்லை|Hindi pa naipadala
+Open the till with the change you counted. You need it to take payments.|افتح الصندوق بالفكة التي عددتها. تحتاجه لاستلام المدفوعات.|گنے ہوئے کھلے پیسوں کے ساتھ کیش دراز کھولیں۔ ادائیگی لینے کے لیے یہ ضروری ہے۔|गिने हुए खुले पैसों से गल्ला खोलें। भुगतान लेने के लिए यह ज़रूरी है।|எண்ணிய சில்லறையுடன் கல்லாவைத் திறக்கவும். பணம் பெற இது தேவை.|Buksan ang kaha gamit ang binilang na barya. Kailangan ito para tumanggap ng bayad.
+Hall: tap a table, tap the dishes, then Send to the kitchen. Pay when the guest leaves.|الصالة: اضغط الطاولة ثم الأطباق ثم أرسل إلى المطبخ. الدفع عند مغادرة الضيف.|ہال: میز دبائیں، ڈشیں دبائیں، پھر کچن کو بھیجیں۔ مہمان کے جاتے وقت ادائیگی لیں۔|हॉल: टेबल दबाएँ, व्यंजन दबाएँ, फिर रसोई में भेजें। मेहमान के जाते समय भुगतान लें।|அரங்கு: மேசையை, பின் உணவுகளைத் தட்டி, சமையலறைக்கு அனுப்பவும். விருந்தினர் செல்லும்போது பணம் பெறவும்.|Dining: pindutin ang mesa, ang mga putahe, saka Ipadala sa kusina. Bayad kapag aalis na ang customer.
+Takeaway: tap the dishes, then Pay. Delivery: type the phone first, and earlier guests are filled in for you.|السفري: اضغط الأطباق ثم ادفع. التوصيل: اكتب الهاتف أولًا وتُملأ بيانات الضيوف السابقين تلقائيًا.|ٹیک اوے: ڈشیں دبائیں، پھر ادائیگی۔ ڈیلیوری: پہلے فون لکھیں، پرانے مہمانوں کی تفصیل خود بھر جاتی ہے۔|टेकअवे: व्यंजन दबाएँ, फिर भुगतान। डिलीवरी: पहले फ़ोन लिखें, पुराने मेहमानों का विवरण अपने आप भरता है।|பார்சல்: உணவுகளைத் தட்டி, பணம் பெறவும். டெலிவரி: முதலில் தொலைபேசியை எழுதவும்; முந்தைய விருந்தினர் விவரம் தானாக நிரம்பும்.|Takeaway: pindutin ang mga putahe, saka Bayad. Delivery: i-type muna ang telepono at mapupunan ang dating customer.
+Tap a dish on the ticket to add a note such as no onion.|اضغط الطبق في الفاتورة لإضافة ملاحظة مثل بدون بصل.|نوٹ جیسے بغیر پیاز شامل کرنے کے لیے ٹکٹ پر ڈش دبائیں۔|बिना प्याज़ जैसा नोट जोड़ने के लिए टिकट पर व्यंजन दबाएँ।|வெங்காயம் வேண்டாம் போன்ற குறிப்பைச் சேர்க்க, பட்டியலில் உணவைத் தட்டவும்.|Pindutin ang putahe sa ticket para maglagay ng nota gaya ng walang sibuyas.
+At the end, press Count and close. The report shows any difference in cash.|في النهاية اضغط العد والإغلاق. يُظهر التقرير أي فرق في النقد.|آخر میں گن کر بند کریں دبائیں۔ رپورٹ نقد کا کوئی بھی فرق دکھاتی ہے۔|अंत में गिनें और बंद करें दबाएँ। रिपोर्ट नकद का अंतर दिखाती है।|முடிவில் எண்ணி மூடு அழுத்தவும். ரொக்க வித்தியாசத்தை அறிக்கை காட்டும்.|Sa dulo, pindutin ang Bilangin at isara. Ipapakita ng ulat ang kulang o sobra.
+Tap a dish to add it.|اضغط طبقًا لإضافته.|شامل کرنے کے لیے ڈش دبائیں۔|जोड़ने के लिए व्यंजन दबाएँ।|சேர்க்க உணவைத் தட்டவும்.|Pindutin ang putahe para idagdag.
+View order|عرض الطلب|آرڈر دیکھیں|ऑर्डर देखें|ஆர்டரைப் பார்|Tingnan ang order
+Back to the menu|رجوع إلى القائمة|مینو پر واپس|मेनू पर वापस|மெனுவுக்குத் திரும்பு|Bumalik sa menu
+No dish with this name.|لا يوجد طبق بهذا الاسم.|اس نام کی کوئی ڈش نہیں۔|इस नाम का कोई व्यंजन नहीं।|இந்தப் பெயரில் உணவு இல்லை.|Walang putahe sa pangalang ito.
+Clear|مسح|صاف کریں|साफ़ करें|அழி|Burahin
+Add a note|أضف ملاحظة|نوٹ شامل کریں|नोट जोड़ें|குறிப்பு சேர்|Magdagdag ng nota
+Hold|تعليق|روک رکھیں|होल्ड करें|நிறுத்தி வை|I-hold
+On hold|معلّق|روکا ہوا|होल्ड पर|நிறுத்தப்பட்டது|Naka-hold
+0 removes the dish|0 يزيل الطبق|0 سے ڈش ہٹ جاتی ہے|0 से व्यंजन हट जाता है|0 இட்டால் உணவு நீங்கும்|Aalisin ng 0 ang putahe
+No onion|بدون بصل|بغیر پیاز|बिना प्याज़|வெங்காயம் வேண்டாம்|Walang sibuyas
+No garlic|بدون ثوم|بغیر لہسن|बिना लहसुन|பூண்டு வேண்டாம்|Walang bawang
+Less salt|ملح أقل|کم نمک|कम नमक|உப்பு குறைவாக|Bawas asin
+Extra spicy|حار جدًا|زیادہ مرچ|ज़्यादा तीखा|அதிக காரம்|Mas maanghang
+Not spicy|غير حار|بغیر مرچ|तीखा नहीं|காரம் வேண்டாம்|Hindi maanghang
+Well done|مطهو جيدًا|خوب پکا ہوا|अच्छी तरह पका|நன்கு வேகவைத்தது|Lutong-luto
+No ice|بدون ثلج|بغیر برف|बिना बर्फ़|ஐஸ் வேண்டாம்|Walang yelo
+Sauce on the side|الصلصة جانبًا|چٹنی الگ|सॉस अलग से|சாஸ் தனியாக|Hiwalay ang sauce
+Remove everything from this ticket?|إزالة كل شيء من هذه الفاتورة؟|اس ٹکٹ سے سب کچھ ہٹا دیں؟|इस टिकट से सब कुछ हटाएँ?|இந்தப் பட்டியலில் அனைத்தையும் நீக்கவா?|Alisin lahat sa ticket na ito?
+Leave this order as it was?|ترك الطلب كما كان؟|آرڈر کو ویسا ہی چھوڑ دیں؟|ऑर्डर को पहले जैसा छोड़ें?|ஆர்டரை முன்பு போலவே விடவா?|Iwan ang order kung ano ito dati?
+Leave it|اتركه|چھوڑ دیں|छोड़ दें|விடு|Iwan
+Name of this till|اسم هذا الصندوق|اس کیش دراز کا نام|इस गल्ले का नाम|இந்தக் கல்லாவின் பெயர்|Pangalan ng kaha
+Cash in the drawer now, {}|النقد في الدرج الآن، {}|دراز میں اس وقت نقد، {}|दराज़ में अभी नकद, {}|இழுப்பறையில் இப்போதுள்ள ரொக்கம், {}|Cash sa drawer ngayon, {}
+Count the change you start with|عدّ الفكة التي تبدأ بها|شروع کے کھلے پیسے گنیں|शुरुआती खुले पैसे गिनें|தொடக்கச் சில்லறையை எண்ணவும்|Bilangin ang panimulang barya
+Already open on another device:|مفتوح على جهاز آخر:|دوسرے آلے پر پہلے سے کھلی ہے:|दूसरे डिवाइस पर पहले से खुला:|வேறொரு சாதனத்தில் திறந்துள்ளது:|Bukas na sa ibang device:
+The till is open|الصندوق مفتوح|کیش دراز کھل گئی|गल्ला खुल गया|கல்லா திறக்கப்பட்டது|Bukas na ang kaha
+This device now uses {}|يستخدم هذا الجهاز الآن {}|یہ آلہ اب {} استعمال کرتا ہے|यह डिवाइस अब {} इस्तेमाल करता है|இந்தச் சாதனம் இப்போது {} பயன்படுத்துகிறது|Gamit na ng device na ito ang {}
+This till is already open. Close it first, or choose another name.|هذا الصندوق مفتوح بالفعل. أغلقه أولًا أو اختر اسمًا آخر.|یہ کیش دراز پہلے سے کھلی ہے۔ پہلے بند کریں یا دوسرا نام چنیں۔|यह गल्ला पहले से खुला है। पहले बंद करें या दूसरा नाम चुनें।|இந்தக் கல்லா ஏற்கனவே திறந்துள்ளது. முதலில் மூடவும் அல்லது வேறு பெயர் தேர்வு செய்யவும்.|Bukas na ang kahang ito. Isara muna o pumili ng ibang pangalan.
+The till was closed.|تم إغلاق الصندوق.|کیش دراز بند ہو چکی ہے۔|गल्ला बंद हो चुका है।|கல்லா மூடப்பட்டது.|Naisara na ang kaha.
+Close the till first|أغلق الصندوق أولًا|پہلے کیش دراز بند کریں|पहले गल्ला बंद करें|முதலில் கல்லாவை மூடவும்|Isara muna ang kaha
+Payment, table {}|الدفع، طاولة {}|ادائیگی، میز {}|भुगतान, टेबल {}|கட்டணம், மேசை {}|Bayad, mesa {}
+Cash and card|نقد وبطاقة|نقد اور کارڈ|नकद और कार्ड|ரொக்கம் மற்றும் அட்டை|Cash at card
+Cash received|النقد المستلم|وصول شدہ نقد|मिला नकद|பெற்ற ரொக்கம்|Natanggap na cash
+Exact|بالضبط|پورے|पूरा|சரியான தொகை|Eksakto
+Discount or split between guests|خصم أو تقسيم بين الضيوف|رعایت یا مہمانوں میں تقسیم|छूट या मेहमानों में बाँटें|தள்ளுபடி அல்லது விருந்தினரிடையே பிரித்தல்|Diskwento o hati-hati ang customer
+Discount, {}|الخصم، {}|رعایت، {}|छूट, {}|தள்ளுபடி, {}|Diskwento, {}
+Number of guests|عدد الضيوف|مہمانوں کی تعداد|मेहमानों की संख्या|விருந்தினர் எண்ணிக்கை|Bilang ng customer
+Take payment|استلام الدفع|ادائیگی لیں|भुगतान लें|பணம் பெறு|Tanggapin ang bayad
+Take payment and send to the kitchen|استلم الدفع وأرسل إلى المطبخ|ادائیگی لیں اور کچن کو بھیجیں|भुगतान लें और रसोई में भेजें|பணம் பெற்று சமையலறைக்கு அனுப்பு|Tanggapin ang bayad at ipadala sa kusina
+{} still missing|ينقص {}|ابھی {} کم ہیں|अभी {} कम है|இன்னும் {} குறைவு|Kulang pa ng {}
+{} each|{} لكل ضيف|فی مہمان {}|प्रति मेहमान {}|ஒருவருக்கு {}|{} bawat isa
+The cash received is less than the bill.|النقد المستلم أقل من الفاتورة.|وصول شدہ نقد بل سے کم ہے۔|मिला नकद बिल से कम है।|பெற்ற ரொக்கம் பில்லை விடக் குறைவு.|Mas mababa sa bill ang natanggap na cash.
+Change to give back|الباقي للضيف|واپس دینے کی رقم|लौटाने की रकम|திருப்பித் தர வேண்டியது|Sukli
+Part paid in cash|الجزء المدفوع نقدًا|نقد ادا کردہ حصہ|नकद में दिया हिस्सा|ரொக்கமாகச் செலுத்திய பகுதி|Bahaging cash
+Enter the part paid in cash. It must be less than the bill.|أدخل الجزء المدفوع نقدًا. يجب أن يكون أقل من الفاتورة.|نقد ادا کردہ حصہ لکھیں۔ یہ بل سے کم ہونا چاہیے۔|नकद में दिया हिस्सा लिखें। यह बिल से कम होना चाहिए।|ரொக்கமாகச் செலுத்திய பகுதியை உள்ளிடவும். அது பில்லை விடக் குறைவாக இருக்க வேண்டும்.|Ilagay ang bahaging cash. Dapat mas mababa sa bill.
+To take by card|المطلوب بالبطاقة|کارڈ سے لینا ہے|कार्ड से लेना है|அட்டையில் பெற வேண்டியது|Sisingilin sa card
+This bill was changed or paid on another device. Close this window and check it.|تم تعديل الفاتورة أو دفعها على جهاز آخر. أغلق هذه النافذة وراجعها.|یہ بل دوسرے آلے پر بدلا یا ادا کیا گیا۔ یہ ونڈو بند کر کے دیکھیں۔|यह बिल दूसरे डिवाइस पर बदला या चुकाया गया। यह विंडो बंद करके जाँचें।|இந்தப் பில் வேறு சாதனத்தில் மாற்றப்பட்டது அல்லது செலுத்தப்பட்டது. சாளரத்தை மூடிச் சரிபார்க்கவும்.|Binago o binayaran na ang bill sa ibang device. Isara ito at tingnan.
+Only a part was saved. Check Open orders before you try again.|حُفظ جزء فقط. راجع الطلبات المفتوحة قبل المحاولة مجددًا.|صرف ایک حصہ محفوظ ہوا۔ دوبارہ کوشش سے پہلے کھلے آرڈر دیکھیں۔|केवल एक हिस्सा सहेजा गया। दोबारा कोशिश से पहले खुले ऑर्डर देखें।|ஒரு பகுதி மட்டுமே சேமிக்கப்பட்டது. மீண்டும் முயலும் முன் திறந்த ஆர்டர்களைப் பார்க்கவும்.|Bahagi lang ang na-save. Tingnan ang Bukas na order bago ulitin.
+The payment was not saved. Try again.|لم يُحفظ الدفع. حاول مرة أخرى.|ادائیگی محفوظ نہیں ہوئی۔ دوبارہ کوشش کریں۔|भुगतान सहेजा नहीं गया। फिर कोशिश करें।|கட்டணம் சேமிக்கப்படவில்லை. மீண்டும் முயலவும்.|Hindi na-save ang bayad. Subukan ulit.
+Print bill|طباعة الفاتورة|بل پرنٹ کریں|बिल प्रिंट करें|பில் அச்சிடு|I-print ang bill
+Next order|الطلب التالي|اگلا آرڈر|अगला ऑर्डर|அடுத்த ஆர்டர்|Susunod na order
+Refund|استرداد|رقم واپسی|रिफ़ंड|பணத்தைத் திருப்பு|Refund
+Refund {}|استرداد {}|{} کی واپسی|{} का रिफ़ंड|{} திருப்பு|I-refund ang {}
+Refund saved|حُفظ الاسترداد|رقم واپسی محفوظ ہو گئی|रिफ़ंड सहेजा गया|திருப்பம் சேமிக்கப்பட்டது|Na-save ang refund
+Refunded|مسترد|رقم واپس|रिफ़ंड हुआ|திருப்பப்பட்டது|Na-refund
+Refunded {}, {}|استُرد {}، {}|رقم واپس {}، {}|रिफ़ंड {}, {}|திருப்பப்பட்டது {}, {}|Na-refund {}, {}
+Money goes back by|يُعاد المبلغ عبر|رقم واپسی کا طریقہ|पैसा वापस किससे|பணம் திருப்பும் முறை|Paraan ng pagbalik ng pera
+Cash comes from|النقد من|نقد کہاں سے|नकद कहाँ से|ரொக்கம் எங்கிருந்து|Galing saan ang cash
+Safe or office|الخزنة أو المكتب|تجوری یا دفتر|तिजोरी या दफ़्तर|பெட்டகம் அல்லது அலுவலகம்|Kaha de yero o opisina
+Reason|السبب|وجہ|कारण|காரணம்|Dahilan
+The order is cancelled. Nothing is taken from stock.|يُلغى الطلب. لا يُخصم شيء من المخزون.|آرڈر منسوخ ہوگا۔ اسٹاک سے کچھ نہیں لیا جائے گا۔|ऑर्डर रद्द होगा। स्टॉक से कुछ नहीं लिया जाएगा।|ஆர்டர் ரத்தாகும். இருப்பிலிருந்து எதுவும் எடுக்கப்படாது.|Kakanselahin ang order. Walang ibabawas sa stock.
+The sale is removed and the cooked food is counted as waste.|تُزال البيعة ويُحسب الطعام المطبوخ هدرًا.|فروخت ہٹا دی جائے گی اور پکا کھانا ضیاع شمار ہوگا۔|बिक्री हटाई जाएगी और पका खाना बर्बादी गिना जाएगा।|விற்பனை நீக்கப்பட்டு, சமைத்த உணவு வீணாகக் கணக்கிடப்படும்.|Aalisin ang benta at ibibilang na sayang ang nalutong pagkain.
+This sale is in a closed period|هذه البيعة في فترة مغلقة|یہ فروخت بند مدت میں ہے|यह बिक्री बंद अवधि में है|இந்த விற்பனை மூடிய காலத்தில் உள்ளது|Nasa saradong panahon ang bentang ito
+This bill was already refunded.|سبق استرداد هذه الفاتورة.|اس بل کی رقم پہلے ہی واپس ہو چکی ہے۔|इस बिल का रिफ़ंड हो चुका है।|இந்தப் பில் ஏற்கனவே திருப்பப்பட்டது.|Na-refund na ang bill na ito.
+A delivery needs a phone number and an address.|التوصيل يحتاج رقم هاتف وعنوانًا.|ڈیلیوری کے لیے فون نمبر اور پتہ ضروری ہے۔|डिलीवरी के लिए फ़ोन नंबर और पता चाहिए।|டெலிவரிக்கு தொலைபேசி எண்ணும் முகவரியும் தேவை.|Kailangan ng telepono at address sa delivery.
+{} is sold out. Remove it first.|نفد {}. أزله أولًا.|{} ختم ہو گیا ہے۔ پہلے اسے ہٹائیں۔|{} खत्म हो गया। पहले इसे हटाएँ।|{} தீர்ந்துவிட்டது. முதலில் நீக்கவும்.|Ubos na ang {}. Alisin muna.
+The smallest order for this area is {}.|أقل طلب لهذه المنطقة {}.|اس علاقے کے لیے کم از کم آرڈر {} ہے۔|इस इलाके का न्यूनतम ऑर्डर {} है।|இந்தப் பகுதிக்கான குறைந்தபட்ச ஆர்டர் {}.|Ang pinakamababang order sa lugar na ito ay {}.
+All tables|كل الطاولات|تمام میزیں|सभी टेबल|எல்லா மேசைகள்|Lahat ng mesa
+Edit order|تعديل الطلب|آرڈر بدلیں|ऑर्डर बदलें|ஆர்டரை மாற்று|Baguhin ang order
+Changing order {}|تعديل الطلب {}|آرڈر {} کی تبدیلی|ऑर्डर {} बदल रहे हैं|ஆர்டர் {} மாற்றப்படுகிறது|Binabago ang order {}
+Save changes|حفظ التغييرات|تبدیلیاں محفوظ کریں|बदलाव सहेजें|மாற்றங்களைச் சேமி|I-save ang pagbabago
+Order changed|تم تعديل الطلب|آرڈر بدل گیا|ऑर्डर बदल गया|ஆர்டர் மாற்றப்பட்டது|Nabago ang order
+The kitchen already started this order. Add the new dishes as a new order.|بدأ المطبخ هذا الطلب. أضف الأطباق الجديدة كطلب جديد.|کچن یہ آرڈر شروع کر چکا ہے۔ نئی ڈشیں نئے آرڈر کے طور پر شامل کریں۔|रसोई यह ऑर्डर शुरू कर चुकी है। नए व्यंजन नए ऑर्डर में जोड़ें।|சமையலறை இந்த ஆர்டரைத் தொடங்கிவிட்டது. புதிய உணவுகளைப் புதிய ஆர்டராகச் சேர்க்கவும்.|Sinimulan na ito ng kusina. Idagdag ang bagong putahe bilang bagong order.
+Send or clear the open ticket first.|أرسل الفاتورة المفتوحة أو امسحها أولًا.|پہلے کھلا ٹکٹ بھیجیں یا صاف کریں۔|पहले खुला टिकट भेजें या साफ़ करें।|முதலில் திறந்த பட்டியலை அனுப்பவும் அல்லது அழிக்கவும்.|Ipadala o burahin muna ang bukas na ticket.
+New items|أصناف جديدة|نئی ڈشیں|नए आइटम|புதிய உணவுகள்|Bagong item
+Move table|نقل الطاولة|میز بدلیں|टेबल बदलें|மேசை மாற்று|Lumipat ng mesa
+Move table {}|نقل الطاولة {}|میز {} بدلیں|टेबल {} बदलें|மேசை {} மாற்று|Ilipat ang mesa {}
+To table|إلى طاولة|اس میز پر|इस टेबल पर|எந்த மேசைக்கு|Sa mesa
+{}, joins the open bill|{}، تنضم إلى الفاتورة المفتوحة|{}، کھلے بل میں شامل|{}, खुले बिल में जुड़ेगा|{}, திறந்த பில்லுடன் சேரும்|{}, isasama sa bukas na bill
+Move|نقل|منتقل کریں|बदलें|மாற்று|Ilipat
+Table moved|نُقلت الطاولة|میز بدل گئی|टेबल बदल गई|மேசை மாற்றப்பட்டது|Nailipat ang mesa
+There is no other table|لا توجد طاولة أخرى|کوئی اور میز نہیں|कोई और टेबल नहीं|வேறு மேசை இல்லை|Walang ibang mesa
+Handed over|تم التسليم|حوالے کیا|सौंप दिया|ஒப்படைக்கப்பட்டது|Naibigay na
+No open orders. Every order is handed over and paid.|لا توجد طلبات مفتوحة. كل الطلبات مسلّمة ومدفوعة.|کوئی کھلا آرڈر نہیں۔ ہر آرڈر دیا اور ادا کیا جا چکا ہے۔|कोई खुला ऑर्डर नहीं। हर ऑर्डर दिया और चुकाया जा चुका है।|திறந்த ஆர்டர் இல்லை. எல்லாம் ஒப்படைத்து, பணம் பெறப்பட்டது.|Walang bukas na order. Naibigay at bayad na lahat.
+Open since {}|مفتوح منذ {}|{} سے کھلی|{} से खुला|{} முதல் திறந்துள்ளது|Bukas mula {}
+Cash in or out|إدخال أو إخراج نقد|نقد ڈالیں یا نکالیں|नकद डालें या निकालें|ரொக்கம் உள்ளே அல்லது வெளியே|Cash papasok o palabas
+Count and close|العد والإغلاق|گن کر بند کریں|गिनें और बंद करें|எண்ணி மூடு|Bilangin at isara
+Count the drawer yourself. The result is shown after you close.|عدّ الدرج بنفسك. تظهر النتيجة بعد الإغلاق.|دراز خود گنیں۔ نتیجہ بند کرنے کے بعد دکھتا ہے۔|दराज़ खुद गिनें। नतीजा बंद करने के बाद दिखता है।|இழுப்பறையை நீங்களே எண்ணவும். மூடிய பின் முடிவு தெரியும்.|Bilangin mo ang drawer. Lalabas ang resulta pagkasara.
+Bills paid|الفواتير المدفوعة|ادا شدہ بل|चुकाए गए बिल|செலுத்திய பில்கள்|Bayad na bill
+Cash sales|المبيعات النقدية|نقد فروخت|नकद बिक्री|ரொக்க விற்பனை|Bentang cash
+Cash that should be there|النقد المتوقع في الدرج|جتنا نقد ہونا چاہیے|जितना नकद होना चाहिए|இருக்க வேண்டிய ரொக்கம்|Cash na dapat naroon
+Cash with drivers|النقد لدى السائقين|ڈرائیوروں کے پاس نقد|ड्राइवरों के पास नकद|ஓட்டுநர்களிடம் உள்ள ரொக்கம்|Cash na nasa driver
+{} deliveries|{} توصيلات|{} ڈیلیوریاں|{} डिलीवरी|{} டெலிவரிகள்|{} delivery
+{} delivery|{} توصيل|{} ڈیلیوری|{} डिलीवरी|{} டெலிவரி|{} delivery
+Did {} hand over {}?|هل سلّم {} مبلغ {}؟|کیا {} نے {} جمع کرا دیے؟|क्या {} ने {} जमा किए?|{} அவர்கள் {} ஒப்படைத்தாரா?|Naibigay ba ni {} ang {}?
+Yes, it is in the drawer|نعم، في الدرج|ہاں، دراز میں ہے|हाँ, दराज़ में है|ஆம், இழுப்பறையில் உள்ளது|Oo, nasa drawer na
+Added to the drawer|أضيف إلى الدرج|دراز میں شامل ہو گیا|दराज़ में जुड़ गया|இழுப்பறையில் சேர்க்கப்பட்டது|Naidagdag sa drawer
+On this device|على هذا الجهاز|اس آلے پر|इस डिवाइस पर|இந்தச் சாதனத்தில்|Sa device na ito
+Print the bill after each payment|طباعة الفاتورة بعد كل دفع|ہر ادائیگی کے بعد بل پرنٹ کریں|हर भुगतान के बाद बिल प्रिंट करें|ஒவ்வொரு கட்டணத்துக்குப் பின் பில் அச்சிடு|I-print ang bill pagkatapos ng bayad
+Print a kitchen slip with each order|طباعة ورقة للمطبخ مع كل طلب|ہر آرڈر کے ساتھ کچن سلپ پرنٹ کریں|हर ऑर्डर के साथ रसोई पर्ची प्रिंट करें|ஒவ்வொரு ஆர்டருக்கும் சமையலறைச் சீட்டு அச்சிடு|I-print ang kitchen slip sa bawat order
+Earlier shifts|الورديات السابقة|پچھلی شفٹیں|पिछली शिफ़्ट|முந்தைய பணிநேரங்கள்|Nakaraang shift
+Till|الصندوق|کیش دراز|गल्ला|கல்லா|Kaha
+Opened|الفتح|کھلنے کا وقت|खुलने का समय|திறந்தது|Binuksan
+Total taken|إجمالي المقبوض|کل وصولی|कुल वसूली|மொத்த வசூல்|Kabuuang natanggap
+Cash counted|النقد المعدود|گنا ہوا نقد|गिना नकद|எண்ணிய ரொக்கம்|Binilang na cash
+Cash counted, {}|النقد المعدود، {}|گنا ہوا نقد، {}|गिना नकद, {}|எண்ணிய ரொக்கம், {}|Binilang na cash, {}
+Difference|الفرق|فرق|अंतर|வித்தியாசம்|Diperensya
+What happened|ماذا حدث|کیا ہوا|क्या हुआ|என்ன நடந்தது|Ano ang nangyari
+Cash moved to the safe|نُقل النقد إلى الخزنة|نقد تجوری میں رکھا|नकद तिजोरी में रखा|ரொக்கம் பெட்டகத்துக்கு மாற்றப்பட்டது|Cash na inilipat sa kaha de yero
+Change added to the drawer|أضيفت فكة إلى الدرج|دراز میں کھلے پیسے ڈالے|दराज़ में खुले पैसे डाले|இழுப்பறையில் சில்லறை சேர்க்கப்பட்டது|Baryang idinagdag sa drawer
+An expense paid from the drawer|مصروف دُفع من الدرج|دراز سے ادا کیا خرچ|दराज़ से दिया खर्च|இழுப்பறையிலிருந்து செலுத்திய செலவு|Gastos na binayaran mula sa drawer
+Category, for an expense|الفئة، للمصروف|زمرہ، خرچ کے لیے|श्रेणी, खर्च के लिए|வகை, செலவுக்கு|Kategorya, para sa gastos
+The expense includes {}% VAT|المصروف يشمل ضريبة {}%|خرچ میں {}% VAT شامل ہے|खर्च में {}% VAT शामिल|செலவில் {}% VAT அடங்கும்|Kasama sa gastos ang {}% VAT
+There is not that much cash in the drawer.|لا يوجد هذا المبلغ في الدرج.|دراز میں اتنا نقد نہیں ہے۔|दराज़ में इतना नकद नहीं है।|இழுப்பறையில் அவ்வளவு ரொக்கம் இல்லை.|Wala nang ganoong cash sa drawer.
+Close {}|إغلاق {}|{} بند کریں|{} बंद करें|{} மூடு|Isara ang {}
+{} notes|أوراق {}|{} کے نوٹ|{} के नोट|{} நோட்டுகள்|Papel na {}
+Coins, total {}|العملات المعدنية، المجموع {}|سکے، کل {}|सिक्के, कुल {}|நாணயங்கள், மொத்தம் {}|Barya, kabuuang {}
+{} bills are not paid yet. They stay open for the next shift.|{} فواتير لم تُدفع بعد. تبقى مفتوحة للوردية التالية.|{} بل ابھی ادا نہیں ہوئے۔ اگلی شفٹ کے لیے کھلے رہیں گے۔|{} बिल अभी बाकी हैं। अगली शिफ़्ट के लिए खुले रहेंगे।|{} பில்கள் இன்னும் செலுத்தப்படவில்லை. அடுத்த பணிநேரத்துக்குத் திறந்திருக்கும்.|{} bill ang hindi pa bayad. Mananatiling bukas sa susunod na shift.
+Cash is still with the drivers:|ما زال النقد لدى السائقين:|نقد ابھی ڈرائیوروں کے پاس ہے:|नकद अभी ड्राइवरों के पास है:|ரொக்கம் இன்னும் ஓட்டுநர்களிடம் உள்ளது:|Nasa driver pa ang cash:
+Counted|المعدود|گنا ہوا|गिना हुआ|எண்ணியது|Nabilang
+Count the cash first.|عدّ النقد أولًا.|پہلے نقد گنیں۔|पहले नकद गिनें।|முதலில் ரொக்கத்தை எண்ணவும்.|Bilangin muna ang cash.
+Close the till|إغلاق الصندوق|کیش دراز بند کریں|गल्ला बंद करें|கல்லாவை மூடு|Isara ang kaha
+The till is closed on this device|الصندوق مغلق على هذا الجهاز|اس آلے پر کیش دراز بند ہے|इस डिवाइस पर गल्ला बंद है|இந்தச் சாதனத்தில் கல்லா மூடியுள்ளது|Sarado ang kaha sa device na ito
+Count the change in the drawer, then open the till to take payments. Orders can be sent to the kitchen without it.|عدّ الفكة في الدرج ثم افتح الصندوق لاستلام المدفوعات. يمكن إرسال الطلبات إلى المطبخ بدونه.|دراز کے کھلے پیسے گنیں، پھر ادائیگی لینے کے لیے کیش دراز کھولیں۔ اس کے بغیر بھی آرڈر کچن کو بھیجے جا سکتے ہیں۔|दराज़ के खुले पैसे गिनें, फिर भुगतान लेने के लिए गल्ला खोलें। इसके बिना भी ऑर्डर रसोई में भेजे जा सकते हैं।|இழுப்பறைச் சில்லறையை எண்ணி, பணம் பெறக் கல்லாவைத் திறக்கவும். அது இல்லாமலும் ஆர்டர்களைச் சமையலறைக்கு அனுப்பலாம்.|Bilangin ang barya sa drawer, saka buksan ang kaha para tumanggap ng bayad. Puwedeng magpadala ng order sa kusina kahit sarado ito.
+Till report {}|تقرير الصندوق {}|کیش دراز رپورٹ {}|गल्ला रिपोर्ट {}|கல்லா அறிக்கை {}|Ulat ng kaha {}
+The cash agrees|النقد مطابق|نقد برابر ہے|नकद सही है|ரொக்கம் சரியாக உள்ளது|Tugma ang cash
+{} missing|ناقص {}|{} کم|{} कम|{} குறைவு|Kulang ng {}
+{} too much|زائد {}|{} زیادہ|{} ज़्यादा|{} அதிகம்|Sobra ng {}
+Cash at the start|النقد في البداية|شروع کا نقد|शुरुआती नकद|தொடக்க ரொக்கம்|Panimulang cash
+Cash refunds|استردادات نقدية|نقد واپسی|नकद रिफ़ंड|ரொக்கத் திருப்பங்கள்|Refund na cash
+Card refunds|استردادات البطاقة|کارڈ واپسی|कार्ड रिफ़ंड|அட்டைத் திருப்பங்கள்|Refund sa card
+Change added|فكة مضافة|شامل کیے کھلے پیسے|जोड़े गए खुले पैसे|சேர்த்த சில்லறை|Idinagdag na barya
+Taken out|المسحوب|نکالا گیا|निकाला गया|எடுத்தது|Inilabas
+VAT included|الضريبة المشمولة|شامل VAT|शामिल VAT|அடங்கிய VAT|Kasamang VAT
+Discounts given|الخصومات الممنوحة|دی گئی رعایتیں|दी गई छूट|வழங்கிய தள்ளுபடிகள்|Ibinigay na diskwento
+Quick notes for the kitchen, separated by commas|ملاحظات سريعة للمطبخ، تفصل بينها فواصل|کچن کے فوری نوٹ، کاما سے الگ|रसोई के झटपट नोट, अल्पविराम से अलग|சமையலறைக்கான விரைவுக் குறிப்புகள், காற்புள்ளியால் பிரிக்கவும்|Mabilis na nota sa kusina, pinaghihiwalay ng kuwit
+Cash differences at the till|فروقات النقد في الصندوق|کیش دراز میں نقد کا فرق|गल्ले में नकद का अंतर|கல்லா ரொக்க வித்தியாசங்கள்|Diperensya ng cash sa kaha
+Till count difference|فرق عد الصندوق|کیش گنتی کا فرق|गल्ला गिनती का अंतर|கல்லா எண்ணிக்கை வித்தியாசம்|Diperensya sa bilang ng kaha
+Refund, {}|استرداد، {}|رقم واپسی، {}|रिफ़ंड, {}|திருப்பம், {}|Refund, {}
 `;

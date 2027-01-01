@@ -12,10 +12,12 @@ const Core = (() => {
     4000: 'Food and drink sales', 4010: 'Delivery income', 5000: 'Food cost', 5100: 'Waste and stock differences'
   };
   const EXP = { 6000: 'Salaries', 6015: 'Visas and staff documents', 6010: 'Rent', 6020: 'Electricity and water', 6030: 'Gas', 6040: 'Cleaning', 6050: 'Packaging', 6060: 'Maintenance', 6070: 'Marketing', 6080: 'Delivery and transport', 6090: 'Licences and fees', 6100: 'Internet and phone', 6900: 'Other expenses' };
-  Object.assign(ACC, EXP, { 6005: 'End of service and leave pay', 6800: 'Depreciation', 6850: 'Loan interest and bank charges' });
+  Object.assign(ACC, EXP, { 6005: 'End of service and leave pay', 6800: 'Depreciation', 6850: 'Loan interest and bank charges', 6950: 'Cash differences at the till' });
   const list = o => Object.values(o || {});
   const day = iso => { const d = new Date(iso); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
   const payAcc = m => m === 'Cash' ? 1000 : m === 'Credit' ? 2000 : 1010;
+  /* how much of a bill was paid in cash: all, none, or a part */
+  const cashOf = o => o.pay === 'Cash' ? r2(o.total) : o.pay === 'Cash and card' ? r2(Math.min(+o.cashAmt || 0, o.total)) : 0;
   const feeNet = o => o.total ? r2((+o.fee || 0) * (o.total - o.vat) / o.total) : 0;
   const lastClose = D => list(D.closings).sort((a, b) => a.at < b.at ? 1 : -1)[0] || null;
 
@@ -70,8 +72,10 @@ const Core = (() => {
           post(o.readyAt, o.no, 'Food cost of sale', [[5000, cost, 0], [1200, 0, cost]]);
         }
       }
-      if (o.paidAt && o.paidAt > t0 && o.status !== 'void') post(o.paidAt, o.no, 'Bill paid, ' + (o.pay || 'Cash'), [[payAcc(o.pay), o.total, 0], [1100, 0, o.total]]);
+      if (o.paidAt && o.paidAt > t0 && (o.status !== 'void' || o.refundAt)) { const c = o.pay ? cashOf(o) : o.total; post(o.paidAt, o.no, 'Bill paid, ' + (o.pay || 'Cash'), [[1000, c, 0], [1010, r2(o.total) - c, 0], [1100, 0, o.total]]); }
+      if (o.refundAt && o.refundAt > t0) post(o.refundAt, o.no, 'Refund, ' + (o.refundPay || 'Cash'), [[1100, o.total, 0], [payAcc(o.refundPay || 'Cash'), 0, o.total]]);
     }
+    for (const s of list(D.shifts)) if (s.closedAt && s.closedAt > t0 && r2(s.diff)) post(s.closedAt, s.no, 'Till count difference', s.diff < 0 ? [[6950, -s.diff, 0], [1000, 0, -s.diff]] : [[1000, s.diff, 0], [6950, 0, s.diff]]);
     for (const e of list(D.expenses)) if (e.at > t0) {
       if (+e.cat === 3000) post(e.at, 'Capital', e.desc || 'Owner money in', [[payAcc(e.pay), e.net, 0], [3000, 0, e.net]]);
       else if (+e.cat === 3050) post(e.at, 'Drawings', e.desc || 'Owner money out', [[3050, e.net, 0], [payAcc(e.pay), 0, e.net]]);
@@ -91,6 +95,13 @@ const Core = (() => {
     for (const e of list(D.expenses)) if (e.pay === 'Credit' && e.supplier) b[e.supplier] = r2((b[e.supplier] || 0) + e.net + e.vat);
     for (const p of list(D.payments)) b[p.supplier] = r2((b[p.supplier] || 0) - p.amount);
     return b;
+  }
+  /* one till shift: what was taken, given back, and how much cash should be in the drawer */
+  function till(D, s) {
+    const os = list(D.orders).filter(o => o.shift === s.id && o.paidAt), bk = list(D.orders).filter(o => o.refundAt && o.backShift === s.id), add = (a, f) => r2(a.reduce((n, x) => n + (+f(x) || 0), 0)), kinds = {};
+    for (const o of os) kinds[o.kind || 'Dine in'] = r2((kinds[o.kind || 'Dine in'] || 0) + o.total);
+    const cash = add(os, cashOf), bank = add(os.filter(o => o.pay === 'Bank transfer'), o => o.total), total = add(os, o => o.total), back = add(bk.filter(o => o.refundPay === 'Cash'), o => o.total), mv = s.cash || [], inn = add(mv.filter(c => c.v > 0), c => c.v), out = add(mv.filter(c => c.v < 0), c => -c.v);
+    return { n: os.length, total, cash, bank, card: r2(total - cash - bank), back, backCard: add(bk.filter(o => o.refundPay !== 'Cash'), o => o.total), in: inn, out, vat: add(os, o => o.vat), disc: add(os, o => o.disc), kinds, expected: r2((+s.float || 0) + cash - back + inn - out) };
   }
   const within = (at, f, t) => { if (!at) return false; const d = day(at); return d >= f && d <= t; };
 
@@ -227,6 +238,6 @@ const Core = (() => {
     const total = r2(run.lines.reduce((s, l) => s + Math.max(0, l.net), 0)), dt = day(now); rows.push(['SCR', id, bank, dt, p(now.getHours()) + p(now.getMinutes()), ym.slice(5) + ym.slice(0, 4), rows.length, total.toFixed(2), 'AED', 'SALARY' + ym.replace('-', '')].join(','));
     return { bad, text: rows.join('\r\n') + '\r\n', name: id + dt.slice(2).replace(/-/g, '') + p(now.getHours()) + p(now.getMinutes()) + p(now.getSeconds()) + '.SIF' };
   }
-  return { dOf, addD, span, hrSet, works, dayOf, overtime, leaveDays, unpaidPart, staffOwes, months, leaveBalance, gratuity, payLine, settle, payJournal, finalJournal, daysLeft, sif, balances, ledger, cashflow, equity, payables, receivables, ACC, EXP, list, r2, r4, day, totals, usage, dishCost, unitPrice, calc, owed, kpi, profit, toBuy, received, closing, lastClose, within };
+  return { cashOf, till, dOf, addD, span, hrSet, works, dayOf, overtime, leaveDays, unpaidPart, staffOwes, months, leaveBalance, gratuity, payLine, settle, payJournal, finalJournal, daysLeft, sif, balances, ledger, cashflow, equity, payables, receivables, ACC, EXP, list, r2, r4, day, totals, usage, dishCost, unitPrice, calc, owed, kpi, profit, toBuy, received, closing, lastClose, within };
 })();
 if (typeof module !== 'undefined') module.exports = Core;

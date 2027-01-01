@@ -1,21 +1,8 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>Orbit F&amp;D demo</title>
-<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#8c1f1a">
-<link rel="icon" href="icons/192.png"><link rel="stylesheet" href="css/fonts.css"><link rel="stylesheet" href="css/app.css"><link rel="stylesheet" href="css/demo.css"></head>
-<body><script>new MutationObserver(()=>{for(const c of document.querySelectorAll(".stack td:not([data-l])")){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest("table").rows[0].cells[i]?.textContent||""}}).observe(document,{childList:true,subtree:true})</script><div id="app"><div class="gmsg"><p>Loading</p></div></div><div id="welcome" hidden></div><div id="tourbar" hidden></div><button id="homebtn" data-w="home">Client page</button><dialog id="dlg"></dialog><div id="toast" role="status"></div>
-<script>window.DEMO=true;window.HOSTED=true;window.RESTAURANT={}</script>
-<script src="client.js"></script>
-<script src="js/core.js"></script>
-<script src="js/store.js"></script>
-<script src="js/lang.js"></script>
-<script src="js/i18n.js"></script>
-<script src="js/ui.js"></script>
-<script src="js/qrcode.js"></script>
-<script src="js/guest.js"></script>
-<script src="js/hr.js"></script>
-<script src="js/staff.js"></script>
-<script src="js/sample.js"></script>
-<script src="js/connect.js"></script>
-<script src="js/demo.js"></script>
-<script src="js/boot.js"></script>
-</body></html>
+<html lang="en"><head><meta charset="utf-8"><title>Orbit F&amp;D</title>
+<meta name="claude:search" content="Orbit F&amp;D, a restaurant management system: guests scan a QR code to order or rate a meal, and order online for delivery or pick up. Staff run the kitchen board, recipes, stock, purchasing, receiving, drivers, expenses, general ledger and financial reports. Warm tomato, saffron and plum look with drawn plates of food and an icon side panel and a header with language, help, theme and layout. Six languages: English, Arabic, Urdu, Hindi, Tamil and Tagalog. Also known as restaurant POS, ERP, kitchen display and food cost control.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#34101f">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&display=swap"><link rel="stylesheet" href="css/app.css"></head>
+<body><script>new MutationObserver(()=>{for(const c of document.querySelectorAll(".stack td:not([data-l])")){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest("table").rows[0].cells[i]?.textContent||""}}).observe(document,{childList:true,subtree:true})</script><div id="app"><div class="gmsg"><p>Loading</p></div></div><dialog id="dlg"></dialog><div id="toast" role="status"></div>
+<script src="config.js"></script><script src="js/core.js"></script><script src="js/store.js"></script><script src="js/lang.js"></script><script src="js/i18n.js"></script><script src="js/ui.js"></script><script src="js/qrcode.js"></script><script src="js/guest.js"></script><script src="js/hr.js"></script><script src="js/pos.js"></script><script src="js/staff.js"></script><script src="js/sample.js"></script><script src="js/connect.js"></script><script src="js/boot.js"></script></body></html>

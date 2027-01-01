@@ -42,6 +42,8 @@ const Sample = (() => {
     };
     for (let g = 6; g >= 0; g--) for (const h of [12, 13, 14, 19, 20, 21]) { const m = rnd(50); if (g || new Date(ago(0, h + 1, m)) < new Date()) order(g, h, m); if (g < 2 && h === 20 && g) order(g, 20, 55); }
     order(0, 0, 4, 'new'); order(0, 0, 11, 'cooking'); order(0, 0, 24, 'cooking'); order(0, 0, 16, 'ready'); order(0, 0, 2, 'new');
+    /* earlier till shifts: payments of each past day belong to one drawer */
+    for (let g = 6; g >= 1; g--) { const day = Core.day(ago(g, 12)), s = { id: newId(), no: 'TL-' + (7 - g), at: ago(g, 11, 30), till: 'Till 1', by: '', float: 300, cash: [], closedAt: ago(g, 23, 30), closedBy: '', note: '' }; for (const o of Object.values(D.orders)) if (o.paidAt && Core.day(o.paidAt) === day) o.shift = s.id; const z = Core.till(D, s), out = Math.floor(z.cash / 100) * 100; if (out) { s.cash = [{ at: ago(g, 23, 20), t: 'safe', v: -out, note: '', by: '' }]; } s.sum = Core.till(D, s); s.expected = s.sum.expected; s.diff = g === 3 ? -5 : 0; s.counted = Core.r2(s.expected + s.diff); add('shifts', s); }
     const L = [items.find(g => g.name === 'Shrimp'), items.find(g => g.name === 'Lamb leg')].map(g => ({ i: g.id, name: g.name, q: 5, unit: g.buy, price: g.price })); add('purchases', { id: newId(), no: 'PO-1', at: ago(1, 17), supplier: sp.Gu, due: Core.day(new Date()), status: 'ordered', note: '', lines: L, total: Core.r2(L.reduce((s, l) => s + l.q * l.price, 0)), by: '' });
     /* save: lists others depend on first, four at a time */
     const jobs = COLS.flatMap(c => Object.values(D[c] || {}).map(x => [c, x])); let n = 0, bad = null; const q = jobs.slice();
